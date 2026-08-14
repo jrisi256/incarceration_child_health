@@ -1,0 +1,1331 @@
+variable,end_year,nr_obs,nr_missing,prcnt_missing,nr_years_reporting,nr_years_reporting_group
+%_65_and_older,2009,3151,10,0.0031735956839098697,13,Medium High
+%_65_and_older,2011,3151,10,0.0031735956839098697,13,Medium High
+%_65_and_older,2012,3151,10,0.0031735956839098697,13,Medium High
+%_65_and_older,2013,3151,10,0.0031735956839098697,13,Medium High
+%_65_and_older,2014,3151,11,0.003490955252300857,13,Medium High
+%_65_and_older,2015,3151,16,0.0050777530942557915,13,Medium High
+%_65_and_older,2016,3151,9,0.002856236115518883,13,Medium High
+%_65_and_older,2017,3151,9,0.002856236115518883,13,Medium High
+%_65_and_older,2018,3151,9,0.002856236115518883,13,Medium High
+%_65_and_older,2019,3151,9,0.002856236115518883,13,Medium High
+%_65_and_older,2020,3151,9,0.002856236115518883,13,Medium High
+%_65_and_older,2021,3151,9,0.002856236115518883,13,Medium High
+%_65_and_older,2022,3151,8,0.0025388765471278957,13,Medium High
+%_american_indian_or_alaska_native,2009,3151,10,0.0031735956839098697,13,Medium High
+%_american_indian_or_alaska_native,2011,3151,10,0.0031735956839098697,13,Medium High
+%_american_indian_or_alaska_native,2012,3151,10,0.0031735956839098697,13,Medium High
+%_american_indian_or_alaska_native,2013,3151,10,0.0031735956839098697,13,Medium High
+%_american_indian_or_alaska_native,2014,3151,11,0.003490955252300857,13,Medium High
+%_american_indian_or_alaska_native,2015,3151,16,0.0050777530942557915,13,Medium High
+%_american_indian_or_alaska_native,2016,3151,9,0.002856236115518883,13,Medium High
+%_american_indian_or_alaska_native,2017,3151,9,0.002856236115518883,13,Medium High
+%_american_indian_or_alaska_native,2018,3151,9,0.002856236115518883,13,Medium High
+%_american_indian_or_alaska_native,2019,3151,9,0.002856236115518883,13,Medium High
+%_american_indian_or_alaska_native,2020,3151,9,0.002856236115518883,13,Medium High
+%_american_indian_or_alaska_native,2021,3151,9,0.002856236115518883,13,Medium High
+%_american_indian_or_alaska_native,2022,3151,8,0.0025388765471278957,13,Medium High
+%_asian,2009,3151,10,0.0031735956839098697,13,Medium High
+%_asian,2011,3151,10,0.0031735956839098697,13,Medium High
+%_asian,2012,3151,10,0.0031735956839098697,13,Medium High
+%_asian,2013,3151,10,0.0031735956839098697,13,Medium High
+%_asian,2014,3151,11,0.003490955252300857,13,Medium High
+%_asian,2015,3151,16,0.0050777530942557915,13,Medium High
+%_asian,2016,3151,9,0.002856236115518883,13,Medium High
+%_asian,2017,3151,9,0.002856236115518883,13,Medium High
+%_asian,2018,3151,9,0.002856236115518883,13,Medium High
+%_asian,2019,3151,9,0.002856236115518883,13,Medium High
+%_asian,2020,3151,9,0.002856236115518883,13,Medium High
+%_asian,2021,3151,9,0.002856236115518883,13,Medium High
+%_asian,2022,3151,8,0.0025388765471278957,13,Medium High
+%_below_18_years_of_age,2009,3151,10,0.0031735956839098697,13,Medium High
+%_below_18_years_of_age,2011,3151,10,0.0031735956839098697,13,Medium High
+%_below_18_years_of_age,2012,3151,10,0.0031735956839098697,13,Medium High
+%_below_18_years_of_age,2013,3151,10,0.0031735956839098697,13,Medium High
+%_below_18_years_of_age,2014,3151,11,0.003490955252300857,13,Medium High
+%_below_18_years_of_age,2015,3151,16,0.0050777530942557915,13,Medium High
+%_below_18_years_of_age,2016,3151,9,0.002856236115518883,13,Medium High
+%_below_18_years_of_age,2017,3151,9,0.002856236115518883,13,Medium High
+%_below_18_years_of_age,2018,3151,9,0.002856236115518883,13,Medium High
+%_below_18_years_of_age,2019,3151,9,0.002856236115518883,13,Medium High
+%_below_18_years_of_age,2020,3151,9,0.002856236115518883,13,Medium High
+%_below_18_years_of_age,2021,3151,9,0.002856236115518883,13,Medium High
+%_below_18_years_of_age,2022,3151,8,0.0025388765471278957,13,Medium High
+%_female,2009,3151,10,0.0031735956839098697,13,Medium High
+%_female,2011,3151,10,0.0031735956839098697,13,Medium High
+%_female,2012,3151,10,0.0031735956839098697,13,Medium High
+%_female,2013,3151,10,0.0031735956839098697,13,Medium High
+%_female,2014,3151,11,0.003490955252300857,13,Medium High
+%_female,2015,3151,16,0.0050777530942557915,13,Medium High
+%_female,2016,3151,9,0.002856236115518883,13,Medium High
+%_female,2017,3151,9,0.002856236115518883,13,Medium High
+%_female,2018,3151,9,0.002856236115518883,13,Medium High
+%_female,2019,3151,9,0.002856236115518883,13,Medium High
+%_female,2020,3151,9,0.002856236115518883,13,Medium High
+%_female,2021,3151,9,0.002856236115518883,13,Medium High
+%_female,2022,3151,8,0.0025388765471278957,13,Medium High
+%_hispanic,2009,3151,10,0.0031735956839098697,13,Medium High
+%_hispanic,2011,3151,10,0.0031735956839098697,13,Medium High
+%_hispanic,2012,3151,10,0.0031735956839098697,13,Medium High
+%_hispanic,2013,3151,10,0.0031735956839098697,13,Medium High
+%_hispanic,2014,3151,11,0.003490955252300857,13,Medium High
+%_hispanic,2015,3151,16,0.0050777530942557915,13,Medium High
+%_hispanic,2016,3151,9,0.002856236115518883,13,Medium High
+%_hispanic,2017,3151,9,0.002856236115518883,13,Medium High
+%_hispanic,2018,3151,9,0.002856236115518883,13,Medium High
+%_hispanic,2019,3151,9,0.002856236115518883,13,Medium High
+%_hispanic,2020,3151,9,0.002856236115518883,13,Medium High
+%_hispanic,2021,3151,9,0.002856236115518883,13,Medium High
+%_hispanic,2022,3151,8,0.0025388765471278957,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2009,3151,10,0.0031735956839098697,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2011,3151,10,0.0031735956839098697,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2012,3151,10,0.0031735956839098697,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2013,3151,10,0.0031735956839098697,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2014,3151,11,0.003490955252300857,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2015,3151,16,0.0050777530942557915,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2016,3151,9,0.002856236115518883,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2017,3151,9,0.002856236115518883,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2018,3151,9,0.002856236115518883,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2019,3151,9,0.002856236115518883,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2020,3151,9,0.002856236115518883,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2021,3151,9,0.002856236115518883,13,Medium High
+%_native_hawaiian_or_other_pacific_islander,2022,3151,8,0.0025388765471278957,13,Medium High
+%_non-hispanic_black,2009,3151,10,0.0031735956839098697,13,Medium High
+%_non-hispanic_black,2011,3151,10,0.0031735956839098697,13,Medium High
+%_non-hispanic_black,2012,3151,10,0.0031735956839098697,13,Medium High
+%_non-hispanic_black,2013,3151,10,0.0031735956839098697,13,Medium High
+%_non-hispanic_black,2014,3151,11,0.003490955252300857,13,Medium High
+%_non-hispanic_black,2015,3151,16,0.0050777530942557915,13,Medium High
+%_non-hispanic_black,2016,3151,9,0.002856236115518883,13,Medium High
+%_non-hispanic_black,2017,3151,9,0.002856236115518883,13,Medium High
+%_non-hispanic_black,2018,3151,9,0.002856236115518883,13,Medium High
+%_non-hispanic_black,2019,3151,9,0.002856236115518883,13,Medium High
+%_non-hispanic_black,2020,3151,9,0.002856236115518883,13,Medium High
+%_non-hispanic_black,2021,3151,9,0.002856236115518883,13,Medium High
+%_non-hispanic_black,2022,3151,8,0.0025388765471278957,13,Medium High
+%_non-hispanic_white,2011,3151,10,0.0031735956839098697,12,Medium
+%_non-hispanic_white,2012,3151,10,0.0031735956839098697,12,Medium
+%_non-hispanic_white,2013,3151,10,0.0031735956839098697,12,Medium
+%_non-hispanic_white,2014,3151,11,0.003490955252300857,12,Medium
+%_non-hispanic_white,2015,3151,16,0.0050777530942557915,12,Medium
+%_non-hispanic_white,2016,3151,9,0.002856236115518883,12,Medium
+%_non-hispanic_white,2017,3151,9,0.002856236115518883,12,Medium
+%_non-hispanic_white,2018,3151,9,0.002856236115518883,12,Medium
+%_non-hispanic_white,2019,3151,9,0.002856236115518883,12,Medium
+%_non-hispanic_white,2020,3151,9,0.002856236115518883,12,Medium
+%_non-hispanic_white,2021,3151,9,0.002856236115518883,12,Medium
+%_non-hispanic_white,2022,3151,8,0.0025388765471278957,12,Medium
+%_not_proficient_in_english,2009,3151,10,0.0031735956839098697,13,Medium High
+%_not_proficient_in_english,2011,3151,12,0.003808314820691844,13,Medium High
+%_not_proficient_in_english,2012,3151,10,0.0031735956839098697,13,Medium High
+%_not_proficient_in_english,2013,3151,10,0.0031735956839098697,13,Medium High
+%_not_proficient_in_english,2014,3151,11,0.003490955252300857,13,Medium High
+%_not_proficient_in_english,2015,3151,16,0.0050777530942557915,13,Medium High
+%_not_proficient_in_english,2016,3151,9,0.002856236115518883,13,Medium High
+%_not_proficient_in_english,2017,3151,9,0.002856236115518883,13,Medium High
+%_not_proficient_in_english,2018,3151,9,0.002856236115518883,13,Medium High
+%_not_proficient_in_english,2019,3151,9,0.002856236115518883,13,Medium High
+%_not_proficient_in_english,2020,3151,9,0.002856236115518883,13,Medium High
+%_not_proficient_in_english,2021,3151,9,0.002856236115518883,13,Medium High
+%_not_proficient_in_english,2022,3151,8,0.0025388765471278957,13,Medium High
+%_rural,2000,3151,11,0.003490955252300857,3,Least
+%_rural,2010,3151,10,0.0031735956839098697,3,Least
+%_rural,2020,3151,8,0.0025388765471278957,3,Least
+access_to_exercise_opportunities,2012,3151,34,0.010790225325293558,9,Medium
+access_to_exercise_opportunities,2013,3151,23,0.0072992700729927005,9,Medium
+access_to_exercise_opportunities,2014,3151,84,0.026658203744842908,9,Medium
+access_to_exercise_opportunities,2016,3151,15,0.004760393525864805,9,Medium
+access_to_exercise_opportunities,2018,3151,15,0.004760393525864805,9,Medium
+access_to_exercise_opportunities,2019,3151,15,0.004760393525864805,9,Medium
+access_to_exercise_opportunities,2021,3151,85,0.026975563313233895,9,Medium
+access_to_exercise_opportunities,2022,3151,71,0.022532529355760077,9,Medium
+access_to_exercise_opportunities,2023,3151,53,0.01682005712472231,9,Medium
+adult_obesity,2005,3151,13,0.004125674389082831,17,Medium High
+adult_obesity,2006,3151,13,0.004125674389082831,17,Medium High
+adult_obesity,2007,3151,7,0.002221516978736909,17,Medium High
+adult_obesity,2008,3151,7,0.002221516978736909,17,Medium High
+adult_obesity,2009,3151,7,0.002221516978736909,17,Medium High
+adult_obesity,2010,3151,7,0.002221516978736909,17,Medium High
+adult_obesity,2011,3151,7,0.002221516978736909,17,Medium High
+adult_obesity,2012,3151,7,0.002221516978736909,17,Medium High
+adult_obesity,2013,3151,16,0.0050777530942557915,17,Medium High
+adult_obesity,2014,3151,9,0.002856236115518883,17,Medium High
+adult_obesity,2015,3151,9,0.002856236115518883,17,Medium High
+adult_obesity,2016,3151,9,0.002856236115518883,17,Medium High
+adult_obesity,2017,3151,9,0.002856236115518883,17,Medium High
+adult_obesity,2018,3151,9,0.002856236115518883,17,Medium High
+adult_obesity,2019,3151,30,0.00952078705172961,17,Medium High
+adult_obesity,2020,3151,11,0.003490955252300857,17,Medium High
+adult_obesity,2021,3151,8,0.0025388765471278957,17,Medium High
+adult_smoking,2008,3151,700,0.22215169787369088,13,Medium High
+adult_smoking,2009,3151,664,0.21072675341161537,13,Medium High
+adult_smoking,2010,3151,645,0.2046969216121866,13,Medium High
+adult_smoking,2011,3151,615,0.195176134560457,13,Medium High
+adult_smoking,2012,3151,440,0.13963821009203428,13,Medium High
+adult_smoking,2014,3151,11,0.003490955252300857,13,Medium High
+adult_smoking,2015,3151,16,0.0050777530942557915,13,Medium High
+adult_smoking,2016,3151,9,0.002856236115518883,13,Medium High
+adult_smoking,2017,3151,9,0.002856236115518883,13,Medium High
+adult_smoking,2018,3151,9,0.002856236115518883,13,Medium High
+adult_smoking,2019,3151,30,0.00952078705172961,13,Medium High
+adult_smoking,2020,3151,11,0.003490955252300857,13,Medium High
+adult_smoking,2021,3151,8,0.0025388765471278957,13,Medium High
+air_pollution_-_particulate_matter,2002,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2003,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2004,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2005,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2006,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2007,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2008,3151,41,0.013011742304030467,18,Medium High
+air_pollution_-_particulate_matter,2009,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2010,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2011,3151,41,0.013011742304030467,18,Medium High
+air_pollution_-_particulate_matter,2012,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2013,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2014,3151,43,0.01364646144081244,18,Medium High
+air_pollution_-_particulate_matter,2015,3151,35,0.011107584893684545,18,Medium High
+air_pollution_-_particulate_matter,2016,3151,35,0.011107584893684545,18,Medium High
+air_pollution_-_particulate_matter,2017,3151,36,0.011424944462075532,18,Medium High
+air_pollution_-_particulate_matter,2018,3151,36,0.011424944462075532,18,Medium High
+air_pollution_-_particulate_matter,2019,3151,36,0.011424944462075532,18,Medium High
+alcohol-impaired_driving_deaths,2008,3151,254,0.0806093303713107,14,Medium High
+alcohol-impaired_driving_deaths,2009,3151,278,0.08822596001269438,14,Medium High
+alcohol-impaired_driving_deaths,2010,3151,272,0.08632180260234847,14,Medium High
+alcohol-impaired_driving_deaths,2011,3151,299,0.0948905109489051,14,Medium High
+alcohol-impaired_driving_deaths,2012,3151,268,0.08505236432878452,14,Medium High
+alcohol-impaired_driving_deaths,2013,3151,284,0.0901301174230403,14,Medium High
+alcohol-impaired_driving_deaths,2014,3151,303,0.09615994922246905,14,Medium High
+alcohol-impaired_driving_deaths,2015,3151,300,0.0952078705172961,14,Medium High
+alcohol-impaired_driving_deaths,2016,3151,276,0.08759124087591241,14,Medium High
+alcohol-impaired_driving_deaths,2017,3151,312,0.09901618533798794,14,Medium High
+alcohol-impaired_driving_deaths,2018,3151,309,0.09806410663281498,14,Medium High
+alcohol-impaired_driving_deaths,2019,3151,277,0.08790860044430339,14,Medium High
+alcohol-impaired_driving_deaths,2020,3151,282,0.08949539828625833,14,Medium High
+alcohol-impaired_driving_deaths,2021,3151,282,0.08949539828625833,14,Medium High
+broadband_access,2019,3151,9,0.002856236115518883,4,Least
+broadband_access,2020,3151,9,0.002856236115518883,4,Least
+broadband_access,2021,3151,9,0.002856236115518883,4,Least
+broadband_access,2022,3151,8,0.0025388765471278957,4,Least
+child_care_centers,2021,3151,182,0.05775944144715963,2,Least
+child_care_centers,2022,3151,159,0.05046017137416693,2,Least
+child_care_cost_burden,2021,3151,11,0.003490955252300857,3,Least
+child_care_cost_burden,2022,3151,11,0.003490955252300857,3,Least
+child_care_cost_burden,2023,3151,9,0.002856236115518883,3,Least
+child_mortality,2010,3151,1090,0.34592192954617584,10,Medium
+child_mortality,2012,3151,1155,0.36655030149158996,10,Medium
+child_mortality,2013,3151,1184,0.3757537289749286,10,Medium
+child_mortality,2015,3151,1209,0.38368771818470326,10,Medium
+child_mortality,2016,3151,1220,0.38717867343700413,10,Medium
+child_mortality,2017,3151,1231,0.390669628689305,10,Medium
+child_mortality,2018,3151,1240,0.3935258648048239,10,Medium
+child_mortality,2019,3151,1266,0.4017772135829895,10,Medium
+child_mortality,2020,3151,1267,0.40209457315138053,10,Medium
+child_mortality,2021,3151,1113,0.35322119961916854,10,Medium
+children_eligible_for_free_or_reduced_price_lunch,2015,3151,20,0.006347191367819739,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2016,3151,28,0.008886067914947636,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2017,3151,130,0.041256743890828305,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2018,3151,131,0.041574103459219296,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2019,3151,129,0.04093938432243732,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2020,3151,62,0.019676293240241192,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2021,3151,586,0.18597270707711838,8,Least
+children_eligible_for_free_or_reduced_price_lunch,2022,3151,550,0.17454776261504285,8,Least
+children_in_poverty,2002,3151,13,0.004125674389082831,21,Medium High
+children_in_poverty,2003,3151,13,0.004125674389082831,21,Medium High
+children_in_poverty,2004,3151,14,0.004443033957473818,21,Medium High
+children_in_poverty,2005,3151,14,0.004443033957473818,21,Medium High
+children_in_poverty,2006,3151,13,0.004125674389082831,21,Medium High
+children_in_poverty,2007,3151,8,0.0025388765471278957,21,Medium High
+children_in_poverty,2008,3151,8,0.0025388765471278957,21,Medium High
+children_in_poverty,2009,3151,14,0.004443033957473818,21,Medium High
+children_in_poverty,2010,3151,8,0.0025388765471278957,21,Medium High
+children_in_poverty,2011,3151,8,0.0025388765471278957,21,Medium High
+children_in_poverty,2012,3151,8,0.0025388765471278957,21,Medium High
+children_in_poverty,2013,3151,8,0.0025388765471278957,21,Medium High
+children_in_poverty,2014,3151,9,0.002856236115518883,21,Medium High
+children_in_poverty,2015,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2016,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2017,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2018,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2019,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2020,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2021,3151,10,0.0031735956839098697,21,Medium High
+children_in_poverty,2022,3151,9,0.002856236115518883,21,Medium High
+children_in_single-parent_households,2009,3151,11,0.003490955252300857,14,Medium High
+children_in_single-parent_households,2010,3151,11,0.003490955252300857,14,Medium High
+children_in_single-parent_households,2011,3151,14,0.004443033957473818,14,Medium High
+children_in_single-parent_households,2012,3151,12,0.003808314820691844,14,Medium High
+children_in_single-parent_households,2013,3151,11,0.003490955252300857,14,Medium High
+children_in_single-parent_households,2014,3151,12,0.003808314820691844,14,Medium High
+children_in_single-parent_households,2015,3151,17,0.005395112662646779,14,Medium High
+children_in_single-parent_households,2016,3151,10,0.0031735956839098697,14,Medium High
+children_in_single-parent_households,2017,3151,10,0.0031735956839098697,14,Medium High
+children_in_single-parent_households,2018,3151,11,0.003490955252300857,14,Medium High
+children_in_single-parent_households,2019,3151,10,0.0031735956839098697,14,Medium High
+children_in_single-parent_households,2020,3151,10,0.0031735956839098697,14,Medium High
+children_in_single-parent_households,2021,3151,10,0.0031735956839098697,14,Medium High
+children_in_single-parent_households,2022,3151,9,0.002856236115518883,14,Medium High
+crude_suicide,2018,3151,772,0.24500158679784195,4,Least
+crude_suicide,2019,3151,755,0.23960647413519517,4,Least
+crude_suicide,2020,3151,718,0.22786417010472865,4,Least
+crude_suicide,2021,3151,724,0.2297683275150746,4,Least
+dentists,2007,3151,10,0.0031735956839098697,14,Medium High
+dentists,2010,3151,9,0.002856236115518883,14,Medium High
+dentists,2011,3151,4,0.0012694382735639479,14,Medium High
+dentists,2012,3151,4,0.0012694382735639479,14,Medium High
+dentists,2013,3151,4,0.0012694382735639479,14,Medium High
+dentists,2014,3151,4,0.0012694382735639479,14,Medium High
+dentists,2015,3151,9,0.002856236115518883,14,Medium High
+dentists,2016,3151,9,0.002856236115518883,14,Medium High
+dentists,2017,3151,9,0.002856236115518883,14,Medium High
+dentists,2018,3151,9,0.002856236115518883,14,Medium High
+dentists,2019,3151,9,0.002856236115518883,14,Medium High
+dentists,2020,3151,9,0.002856236115518883,14,Medium High
+dentists,2021,3151,9,0.002856236115518883,14,Medium High
+dentists,2022,3151,8,0.0025388765471278957,14,Medium High
+diabetes_monitoring,2006,3151,113,0.03586163122818153,8,Least
+diabetes_monitoring,2007,3151,170,0.05395112662646779,8,Least
+diabetes_monitoring,2009,3151,60,0.01904157410345922,8,Least
+diabetes_monitoring,2010,3151,57,0.01808949539828626,8,Least
+diabetes_monitoring,2011,3151,48,0.015233259282767376,8,Least
+diabetes_monitoring,2012,3151,60,0.01904157410345922,8,Least
+diabetes_monitoring,2013,3151,52,0.016502697556331325,8,Least
+diabetes_monitoring,2014,3151,52,0.016502697556331325,8,Least
+diabetes_prevalence,2008,3151,10,0.0031735956839098697,14,Medium High
+diabetes_prevalence,2009,3151,10,0.0031735956839098697,14,Medium High
+diabetes_prevalence,2010,3151,10,0.0031735956839098697,14,Medium High
+diabetes_prevalence,2011,3151,10,0.0031735956839098697,14,Medium High
+diabetes_prevalence,2012,3151,11,0.003490955252300857,14,Medium High
+diabetes_prevalence,2013,3151,16,0.0050777530942557915,14,Medium High
+diabetes_prevalence,2014,3151,9,0.002856236115518883,14,Medium High
+diabetes_prevalence,2015,3151,9,0.002856236115518883,14,Medium High
+diabetes_prevalence,2016,3151,9,0.002856236115518883,14,Medium High
+diabetes_prevalence,2017,3151,9,0.002856236115518883,14,Medium High
+diabetes_prevalence,2018,3151,3130,0.9933354490637892,14,Medium High
+diabetes_prevalence,2019,3151,30,0.00952078705172961,14,Medium High
+diabetes_prevalence,2020,3151,11,0.003490955252300857,14,Medium High
+diabetes_prevalence,2021,3151,8,0.0025388765471278957,14,Medium High
+disconnected_youth,2012,3151,1106,0.35099968264043163,8,Least
+disconnected_youth,2014,3151,1083,0.3437004125674389,8,Least
+disconnected_youth,2017,3151,1739,0.5518882894319264,8,Least
+disconnected_youth,2018,3151,1775,0.5633132338940019,8,Least
+disconnected_youth,2019,3151,1845,0.585528403681371,8,Least
+disconnected_youth,2020,3151,1930,0.6125039669946049,8,Least
+disconnected_youth,2021,3151,1947,0.6178990796572517,8,Least
+disconnected_youth,2022,3151,1978,0.6277372262773723,8,Least
+drinking_water_violations_bin,2012,3151,68,0.021580450650587116,10,Medium
+drinking_water_violations_bin,2013,3151,67,0.02126309108219613,10,Medium
+drinking_water_violations_bin,2014,3151,69,0.021897810218978103,10,Medium
+drinking_water_violations_bin,2016,3151,52,0.016502697556331325,10,Medium
+drinking_water_violations_bin,2017,3151,52,0.016502697556331325,10,Medium
+drinking_water_violations_bin,2018,3151,52,0.016502697556331325,10,Medium
+drinking_water_violations_bin,2019,3151,52,0.016502697556331325,10,Medium
+drinking_water_violations_bin,2020,3151,52,0.016502697556331325,10,Medium
+drinking_water_violations_bin,2021,3151,52,0.016502697556331325,10,Medium
+drinking_water_violations_bin,2022,3151,60,0.01904157410345922,10,Medium
+driving_alone_to_work,2009,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2010,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2011,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2012,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2013,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2014,3151,11,0.003490955252300857,14,Medium High
+driving_alone_to_work,2015,3151,16,0.0050777530942557915,14,Medium High
+driving_alone_to_work,2016,3151,9,0.002856236115518883,14,Medium High
+driving_alone_to_work,2017,3151,9,0.002856236115518883,14,Medium High
+driving_alone_to_work,2018,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2019,3151,9,0.002856236115518883,14,Medium High
+driving_alone_to_work,2020,3151,10,0.0031735956839098697,14,Medium High
+driving_alone_to_work,2021,3151,9,0.002856236115518883,14,Medium High
+driving_alone_to_work,2022,3151,8,0.0025388765471278957,14,Medium High
+drug_overdose_deaths,2014,3151,1569,0.4979371628054586,8,Least
+drug_overdose_deaths,2015,3151,1526,0.48429070136464614,8,Least
+drug_overdose_deaths,2016,3151,1496,0.47476991431291654,8,Least
+drug_overdose_deaths,2017,3151,1431,0.45414154236750237,8,Least
+drug_overdose_deaths,2018,3151,1429,0.4535068232307204,8,Least
+drug_overdose_deaths,2019,3151,1412,0.44811171056807364,8,Least
+drug_overdose_deaths,2020,3151,1354,0.4297048556013964,8,Least
+drug_overdose_deaths,2021,3151,1252,0.3973341796255157,8,Least
+excessive_drinking,2009,3151,558,0.17708663916217074,12,Medium
+excessive_drinking,2010,3151,556,0.17645192002538876,12,Medium
+excessive_drinking,2011,3151,528,0.16756585211044114,12,Medium
+excessive_drinking,2012,3151,926,0.29387496033005395,12,Medium
+excessive_drinking,2014,3151,11,0.003490955252300857,12,Medium
+excessive_drinking,2015,3151,16,0.0050777530942557915,12,Medium
+excessive_drinking,2016,3151,9,0.002856236115518883,12,Medium
+excessive_drinking,2017,3151,9,0.002856236115518883,12,Medium
+excessive_drinking,2018,3151,9,0.002856236115518883,12,Medium
+excessive_drinking,2019,3151,30,0.00952078705172961,12,Medium
+excessive_drinking,2020,3151,11,0.003490955252300857,12,Medium
+excessive_drinking,2021,3151,8,0.0025388765471278957,12,Medium
+firearm_fatalities,2015,3151,987,0.31323389400190416,7,Least
+firearm_fatalities,2016,3151,966,0.30656934306569344,7,Least
+firearm_fatalities,2017,3151,942,0.29895271342430974,7,Least
+firearm_fatalities,2018,3151,925,0.293557600761663,7,Least
+firearm_fatalities,2019,3151,912,0.28943192637258014,7,Least
+firearm_fatalities,2020,3151,880,0.27927642018406856,7,Least
+firearm_fatalities,2021,3151,872,0.27673754363694064,7,Least
+flu_vaccinations,2012,3151,25,0.007933989209774674,10,Medium
+flu_vaccinations,2013,3151,26,0.008251348778165662,10,Medium
+flu_vaccinations,2014,3151,24,0.007616629641383688,10,Medium
+flu_vaccinations,2015,3151,25,0.007933989209774674,10,Medium
+flu_vaccinations,2016,3151,25,0.007933989209774674,10,Medium
+flu_vaccinations,2017,3151,27,0.00856870834655665,10,Medium
+flu_vaccinations,2018,3151,27,0.00856870834655665,10,Medium
+flu_vaccinations,2019,3151,28,0.008886067914947636,10,Medium
+flu_vaccinations,2020,3151,27,0.00856870834655665,10,Medium
+flu_vaccinations,2021,3151,28,0.008886067914947636,10,Medium
+food_environment_index,2011,3151,10,0.0031735956839098697,11,Medium
+food_environment_index,2012,3151,10,0.0031735956839098697,11,Medium
+food_environment_index,2013,3151,10,0.0031735956839098697,11,Medium
+food_environment_index,2014,3151,16,0.0050777530942557915,11,Medium
+food_environment_index,2015,3151,28,0.008886067914947636,11,Medium
+food_environment_index,2016,3151,28,0.008886067914947636,11,Medium
+food_environment_index,2017,3151,28,0.008886067914947636,11,Medium
+food_environment_index,2018,3151,28,0.008886067914947636,11,Medium
+food_environment_index,2019,3151,42,0.013329101872421454,11,Medium
+food_environment_index,2020,3151,42,0.013329101872421454,11,Medium
+food_environment_index,2021,3151,43,0.01364646144081244,11,Medium
+food_insecurity,2011,3151,10,0.0031735956839098697,11,Medium
+food_insecurity,2012,3151,10,0.0031735956839098697,11,Medium
+food_insecurity,2013,3151,10,0.0031735956839098697,11,Medium
+food_insecurity,2014,3151,16,0.0050777530942557915,11,Medium
+food_insecurity,2015,3151,9,0.002856236115518883,11,Medium
+food_insecurity,2016,3151,9,0.002856236115518883,11,Medium
+food_insecurity,2017,3151,9,0.002856236115518883,11,Medium
+food_insecurity,2018,3151,9,0.002856236115518883,11,Medium
+food_insecurity,2019,3151,9,0.002856236115518883,11,Medium
+food_insecurity,2020,3151,9,0.002856236115518883,11,Medium
+food_insecurity,2021,3151,8,0.0025388765471278957,11,Medium
+frequent_mental_distress,2014,3151,11,0.003490955252300857,8,Least
+frequent_mental_distress,2015,3151,16,0.0050777530942557915,8,Least
+frequent_mental_distress,2016,3151,9,0.002856236115518883,8,Least
+frequent_mental_distress,2017,3151,9,0.002856236115518883,8,Least
+frequent_mental_distress,2018,3151,9,0.002856236115518883,8,Least
+frequent_mental_distress,2019,3151,30,0.00952078705172961,8,Least
+frequent_mental_distress,2020,3151,11,0.003490955252300857,8,Least
+frequent_mental_distress,2021,3151,8,0.0025388765471278957,8,Least
+frequent_physical_distress,2014,3151,11,0.003490955252300857,8,Least
+frequent_physical_distress,2015,3151,16,0.0050777530942557915,8,Least
+frequent_physical_distress,2016,3151,9,0.002856236115518883,8,Least
+frequent_physical_distress,2017,3151,9,0.002856236115518883,8,Least
+frequent_physical_distress,2018,3151,9,0.002856236115518883,8,Least
+frequent_physical_distress,2019,3151,30,0.00952078705172961,8,Least
+frequent_physical_distress,2020,3151,11,0.003490955252300857,8,Least
+frequent_physical_distress,2021,3151,8,0.0025388765471278957,8,Least
+gender_pay_gap,2020,3151,13,0.004125674389082831,3,Least
+gender_pay_gap,2021,3151,16,0.0050777530942557915,3,Least
+gender_pay_gap,2022,3151,14,0.004443033957473818,3,Least
+health_care_costs,2007,3151,22,0.006981910504601714,7,Least
+health_care_costs,2009,3151,18,0.005712472231037766,7,Least
+health_care_costs,2011,3151,14,0.004443033957473818,7,Least
+health_care_costs,2012,3151,16,0.0050777530942557915,7,Least
+health_care_costs,2013,3151,16,0.0050777530942557915,7,Least
+health_care_costs,2014,3151,18,0.005712472231037766,7,Least
+health_care_costs,2015,3151,16,0.0050777530942557915,7,Least
+high_school_completion,2019,3151,9,0.002856236115518883,4,Least
+high_school_completion,2020,3151,9,0.002856236115518883,4,Least
+high_school_completion,2021,3151,9,0.002856236115518883,4,Least
+high_school_completion,2022,3151,8,0.0025388765471278957,4,Least
+high_school_graduation,2006,3151,453,0.1437638844811171,14,Medium High
+high_school_graduation,2007,3151,491,0.15582354807997462,14,Medium High
+high_school_graduation,2008,3151,2780,0.8822596001269438,14,Medium High
+high_school_graduation,2009,3151,750,0.23801967629324025,14,Medium High
+high_school_graduation,2010,3151,2323,0.7372262773722628,14,Medium High
+high_school_graduation,2011,3151,461,0.146302761028245,14,Medium High
+high_school_graduation,2012,3151,479,0.15201523325928276,14,Medium High
+high_school_graduation,2013,3151,514,0.1631228181529673,14,Medium High
+high_school_graduation,2015,3151,479,0.15201523325928276,14,Medium High
+high_school_graduation,2017,3151,108,0.0342748333862266,14,Medium High
+high_school_graduation,2018,3151,564,0.17899079657251665,14,Medium High
+high_school_graduation,2019,3151,667,0.2116788321167883,14,Medium High
+high_school_graduation,2020,3151,839,0.2662646778800381,14,Medium High
+high_school_graduation,2021,3151,684,0.2170739447794351,14,Medium High
+hiv_prevalence,2007,3151,921,0.292288162488099,12,Medium
+hiv_prevalence,2008,3151,926,0.29387496033005395,12,Medium
+hiv_prevalence,2009,3151,958,0.3040304665185655,12,Medium
+hiv_prevalence,2010,3151,828,0.26277372262773724,12,Medium
+hiv_prevalence,2012,3151,806,0.2557918121231355,12,Medium
+hiv_prevalence,2013,3151,784,0.2488099016185338,12,Medium
+hiv_prevalence,2015,3151,727,0.23072040622024753,12,Medium
+hiv_prevalence,2016,3151,868,0.2754681053633767,12,Medium
+hiv_prevalence,2018,3151,762,0.24182799111393208,12,Medium
+hiv_prevalence,2019,3151,468,0.1485242780069819,12,Medium
+hiv_prevalence,2020,3151,468,0.1485242780069819,12,Medium
+hiv_prevalence,2021,3151,463,0.14693748016502697,12,Medium
+homeownership,2017,3151,9,0.002856236115518883,6,Least
+homeownership,2018,3151,9,0.002856236115518883,6,Least
+homeownership,2019,3151,9,0.002856236115518883,6,Least
+homeownership,2020,3151,9,0.002856236115518883,6,Least
+homeownership,2021,3151,9,0.002856236115518883,6,Least
+homeownership,2022,3151,8,0.0025388765471278957,6,Least
+homicides,2006,3151,1527,0.48460806093303715,13,Medium High
+homicides,2007,3151,1526,0.48429070136464614,13,Medium High
+homicides,2008,3151,2419,0.7676927959377975,13,Medium High
+homicides,2010,3151,1899,0.6026658203744842,13,Medium High
+homicides,2012,3151,1918,0.6086956521739131,13,Medium High
+homicides,2013,3151,1924,0.610599809584259,13,Medium High
+homicides,2015,3151,1935,0.6140907648365598,13,Medium High
+homicides,2016,3151,1906,0.6048873373532212,13,Medium High
+homicides,2017,3151,1879,0.5963186290066645,13,Medium High
+homicides,2018,3151,1867,0.5925103141859727,13,Medium High
+homicides,2019,3151,1851,0.5874325610917169,13,Medium High
+homicides,2020,3151,1825,0.5791812123135512,13,Medium High
+homicides,2021,3151,1775,0.5633132338940019,13,Medium High
+income_inequality,2013,3151,10,0.0031735956839098697,10,Medium
+income_inequality,2014,3151,11,0.003490955252300857,10,Medium
+income_inequality,2015,3151,18,0.005712472231037766,10,Medium
+income_inequality,2016,3151,11,0.003490955252300857,10,Medium
+income_inequality,2017,3151,9,0.002856236115518883,10,Medium
+income_inequality,2018,3151,11,0.003490955252300857,10,Medium
+income_inequality,2019,3151,10,0.0031735956839098697,10,Medium
+income_inequality,2020,3151,15,0.004760393525864805,10,Medium
+income_inequality,2021,3151,16,0.0050777530942557915,10,Medium
+income_inequality,2022,3151,23,0.0072992700729927005,10,Medium
+infant_mortality,2008,3151,1736,0.5509362107267534,10,Medium
+infant_mortality,2010,3151,1429,0.4535068232307204,10,Medium
+infant_mortality,2012,3151,1813,0.5753728974928594,10,Medium
+infant_mortality,2013,3151,1829,0.5804506505871152,10,Medium
+infant_mortality,2016,3151,1890,0.5998095842589654,10,Medium
+infant_mortality,2017,3151,1891,0.6001269438273564,10,Medium
+infant_mortality,2018,3151,1893,0.6007616629641384,10,Medium
+infant_mortality,2019,3151,1921,0.609647730879086,10,Medium
+infant_mortality,2020,3151,1934,0.6137734052681688,10,Medium
+infant_mortality,2021,3151,1945,0.6172643605204697,10,Medium
+injury_deaths,2010,3151,302,0.09584258965407808,10,Medium
+injury_deaths,2012,3151,131,0.041574103459219296,10,Medium
+injury_deaths,2013,3151,127,0.04030466518565535,10,Medium
+injury_deaths,2015,3151,129,0.04093938432243732,10,Medium
+injury_deaths,2016,3151,118,0.037448429070136464,10,Medium
+injury_deaths,2017,3151,112,0.035544271659790544,10,Medium
+injury_deaths,2018,3151,109,0.03459219295461758,10,Medium
+injury_deaths,2019,3151,119,0.037765788638527455,10,Medium
+injury_deaths,2020,3151,114,0.03617899079657252,10,Medium
+injury_deaths,2021,3151,114,0.03617899079657252,10,Medium
+insufficient_sleep,2014,3151,11,0.003490955252300857,4,Least
+insufficient_sleep,2016,3151,9,0.002856236115518883,4,Least
+insufficient_sleep,2018,3151,9,0.002856236115518883,4,Least
+insufficient_sleep,2020,3151,11,0.003490955252300857,4,Least
+juvenile_arrests,2017,3151,1012,0.32116788321167883,4,Least
+juvenile_arrests,2018,3151,1330,0.4220882259600127,4,Least
+juvenile_arrests,2019,3151,1187,0.37670580768010153,4,Least
+juvenile_arrests,2021,3151,1232,0.39098698825769596,4,Least
+life_expectancy,2017,3151,78,0.024754046334496984,5,Least
+life_expectancy,2018,3151,82,0.026023484608060934,5,Least
+life_expectancy,2019,3151,78,0.024754046334496984,5,Least
+life_expectancy,2020,3151,79,0.02507140590288797,5,Least
+life_expectancy,2021,3151,81,0.025706125039669948,5,Least
+limited_access_to_healthy_foods,2006,3151,43,0.01364646144081244,4,Least
+limited_access_to_healthy_foods,2010,3151,10,0.0031735956839098697,4,Least
+limited_access_to_healthy_foods,2015,3151,28,0.008886067914947636,4,Least
+limited_access_to_healthy_foods,2019,3151,42,0.013329101872421454,4,Least
+living_wage,2021,3151,3151,1,3,Least
+living_wage,2022,3151,3151,1,3,Least
+living_wage,2023,3151,3151,1,3,Least
+long_commute_-_driving_alone,2012,3151,10,0.0031735956839098697,11,Medium
+long_commute_-_driving_alone,2013,3151,10,0.0031735956839098697,11,Medium
+long_commute_-_driving_alone,2014,3151,11,0.003490955252300857,11,Medium
+long_commute_-_driving_alone,2015,3151,16,0.0050777530942557915,11,Medium
+long_commute_-_driving_alone,2016,3151,9,0.002856236115518883,11,Medium
+long_commute_-_driving_alone,2017,3151,9,0.002856236115518883,11,Medium
+long_commute_-_driving_alone,2018,3151,10,0.0031735956839098697,11,Medium
+long_commute_-_driving_alone,2019,3151,9,0.002856236115518883,11,Medium
+long_commute_-_driving_alone,2020,3151,9,0.002856236115518883,11,Medium
+long_commute_-_driving_alone,2021,3151,9,0.002856236115518883,11,Medium
+long_commute_-_driving_alone,2022,3151,8,0.0025388765471278957,11,Medium
+low_birthweight,2006,3151,236,0.07489685814027293,14,Medium High
+low_birthweight,2007,3151,240,0.07616629641383688,14,Medium High
+low_birthweight,2008,3151,231,0.07331006029831799,14,Medium High
+low_birthweight,2010,3151,229,0.07267534116153603,14,Medium High
+low_birthweight,2011,3151,233,0.07394477943509997,14,Medium High
+low_birthweight,2012,3151,109,0.03459219295461758,14,Medium High
+low_birthweight,2013,3151,109,0.03459219295461758,14,Medium High
+low_birthweight,2014,3151,112,0.035544271659790544,14,Medium High
+low_birthweight,2016,3151,114,0.03617899079657252,14,Medium High
+low_birthweight,2017,3151,116,0.03681370993335449,14,Medium High
+low_birthweight,2018,3151,116,0.03681370993335449,14,Medium High
+low_birthweight,2019,3151,114,0.03617899079657252,14,Medium High
+low_birthweight,2020,3151,115,0.0364963503649635,14,Medium High
+low_birthweight,2022,3151,106,0.03364011424944462,14,Medium High
+mammography_screening_65_74,2012,3151,27,0.00856870834655665,10,Medium
+mammography_screening_65_74,2013,3151,29,0.009203427483338623,10,Medium
+mammography_screening_65_74,2014,3151,28,0.008886067914947636,10,Medium
+mammography_screening_65_74,2015,3151,28,0.008886067914947636,10,Medium
+mammography_screening_65_74,2016,3151,28,0.008886067914947636,10,Medium
+mammography_screening_65_74,2017,3151,28,0.008886067914947636,10,Medium
+mammography_screening_65_74,2018,3151,29,0.009203427483338623,10,Medium
+mammography_screening_65_74,2019,3151,29,0.009203427483338623,10,Medium
+mammography_screening_65_74,2020,3151,30,0.00952078705172961,10,Medium
+mammography_screening_65_74,2021,3151,30,0.00952078705172961,10,Medium
+mammography_screening_67_69,2007,3151,294,0.09330371310695018,7,Least
+mammography_screening_67_69,2009,3151,236,0.07489685814027293,7,Least
+mammography_screening_67_69,2010,3151,96,0.030466518565534752,7,Least
+mammography_screening_67_69,2011,3151,96,0.030466518565534752,7,Least
+mammography_screening_67_69,2012,3151,103,0.03268803554427166,7,Least
+mammography_screening_67_69,2013,3151,122,0.03871786734370041,7,Least
+mammography_screening_67_69,2014,3151,110,0.03490955252300857,7,Least
+math_scores,2016,3151,683,0.2167565852110441,2,Least
+math_scores,2018,3151,457,0.14503332275468106,2,Least
+median_household_income,2008,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2010,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2011,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2012,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2013,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2014,3151,12,0.003808314820691844,14,Medium High
+median_household_income,2015,3151,17,0.005395112662646779,14,Medium High
+median_household_income,2016,3151,10,0.0031735956839098697,14,Medium High
+median_household_income,2017,3151,10,0.0031735956839098697,14,Medium High
+median_household_income,2018,3151,10,0.0031735956839098697,14,Medium High
+median_household_income,2019,3151,10,0.0031735956839098697,14,Medium High
+median_household_income,2020,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2021,3151,11,0.003490955252300857,14,Medium High
+median_household_income,2022,3151,9,0.002856236115518883,14,Medium High
+mental_health_providers,2008,3151,10,0.0031735956839098697,13,Medium High
+mental_health_providers,2012,3151,1004,0.31862900666455096,13,Medium High
+mental_health_providers,2013,3151,3151,1,13,Medium High
+mental_health_providers,2014,3151,345,0.10948905109489052,13,Medium High
+mental_health_providers,2015,3151,320,0.10155506188511583,13,Medium High
+mental_health_providers,2016,3151,303,0.09615994922246905,13,Medium High
+mental_health_providers,2017,3151,273,0.08663916217073944,13,Medium High
+mental_health_providers,2018,3151,261,0.0828308473500476,13,Medium High
+mental_health_providers,2019,3151,239,0.07584893684544589,13,Medium High
+mental_health_providers,2020,3151,230,0.072992700729927,13,Medium High
+mental_health_providers,2021,3151,213,0.06759758806728022,13,Medium High
+mental_health_providers,2022,3151,210,0.06664550936210727,13,Medium High
+mental_health_providers,2023,3151,193,0.06125039669946049,13,Medium High
+motor_vehicle_crash_deaths,2006,3151,10,0.0031735956839098697,13,Medium High
+motor_vehicle_crash_deaths,2007,3151,10,0.0031735956839098697,13,Medium High
+motor_vehicle_crash_deaths,2008,3151,10,0.0031735956839098697,13,Medium High
+motor_vehicle_crash_deaths,2010,3151,378,0.11996191685179308,13,Medium High
+motor_vehicle_crash_deaths,2012,3151,404,0.12821326562995874,13,Medium High
+motor_vehicle_crash_deaths,2013,3151,420,0.13329101872421453,13,Medium High
+motor_vehicle_crash_deaths,2015,3151,443,0.14059028879720722,13,Medium High
+motor_vehicle_crash_deaths,2016,3151,460,0.145985401459854,13,Medium High
+motor_vehicle_crash_deaths,2017,3151,451,0.14312916534433512,13,Medium High
+motor_vehicle_crash_deaths,2018,3151,453,0.1437638844811171,13,Medium High
+motor_vehicle_crash_deaths,2019,3151,461,0.146302761028245,13,Medium High
+motor_vehicle_crash_deaths,2020,3151,460,0.145985401459854,13,Medium High
+motor_vehicle_crash_deaths,2021,3151,463,0.14693748016502697,13,Medium High
+number_of_informally_handled_juvenile_delinquency_cases,2017,3151,1736,0.5509362107267534,4,Least
+number_of_informally_handled_juvenile_delinquency_cases,2018,3151,1799,0.5709298635353856,4,Least
+number_of_informally_handled_juvenile_delinquency_cases,2019,3151,1789,0.5677562678514757,4,Least
+number_of_informally_handled_juvenile_delinquency_cases,2021,3151,1764,0.5598222786417011,4,Least
+number_of_juvenile_delinquency_cases_formally_processed_by_a_juvenile_court,2017,3151,882,0.27991113932085054,4,Least
+number_of_juvenile_delinquency_cases_formally_processed_by_a_juvenile_court,2018,3151,1183,0.37543636940653763,4,Least
+number_of_juvenile_delinquency_cases_formally_processed_by_a_juvenile_court,2019,3151,1068,0.3389400190415741,4,Least
+number_of_juvenile_delinquency_cases_formally_processed_by_a_juvenile_court,2021,3151,1047,0.3322754681053634,4,Least
+other_primary_care_providers,2013,3151,3151,1,11,Medium
+other_primary_care_providers,2014,3151,63,0.01999365280863218,11,Medium
+other_primary_care_providers,2015,3151,54,0.0171374166931133,11,Medium
+other_primary_care_providers,2016,3151,51,0.016185337987940335,11,Medium
+other_primary_care_providers,2017,3151,44,0.013963821009203427,11,Medium
+other_primary_care_providers,2018,3151,35,0.011107584893684545,11,Medium
+other_primary_care_providers,2019,3151,31,0.009838146620120596,11,Medium
+other_primary_care_providers,2020,3151,26,0.008251348778165662,11,Medium
+other_primary_care_providers,2021,3151,23,0.0072992700729927005,11,Medium
+other_primary_care_providers,2022,3151,20,0.006347191367819739,11,Medium
+other_primary_care_providers,2023,3151,20,0.006347191367819739,11,Medium
+percentage_of_households_with_high_housing_costs,2015,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_high_housing_costs,2016,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_high_housing_costs,2017,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_high_housing_costs,2018,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_high_housing_costs,2019,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_high_housing_costs,2020,3151,8,0.0025388765471278957,6,Least
+percentage_of_households_with_lack_of_kitchen_or_plumbing,2015,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_lack_of_kitchen_or_plumbing,2016,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_lack_of_kitchen_or_plumbing,2017,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_lack_of_kitchen_or_plumbing,2018,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_lack_of_kitchen_or_plumbing,2019,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_lack_of_kitchen_or_plumbing,2020,3151,8,0.0025388765471278957,6,Least
+percentage_of_households_with_overcrowding,2015,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_overcrowding,2016,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_overcrowding,2017,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_overcrowding,2018,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_overcrowding,2019,3151,9,0.002856236115518883,6,Least
+percentage_of_households_with_overcrowding,2020,3151,8,0.0025388765471278957,6,Least
+physical_inactivity,2005,3151,13,0.004125674389082831,17,Medium High
+physical_inactivity,2006,3151,13,0.004125674389082831,17,Medium High
+physical_inactivity,2007,3151,13,0.004125674389082831,17,Medium High
+physical_inactivity,2008,3151,7,0.002221516978736909,17,Medium High
+physical_inactivity,2009,3151,7,0.002221516978736909,17,Medium High
+physical_inactivity,2010,3151,7,0.002221516978736909,17,Medium High
+physical_inactivity,2011,3151,7,0.002221516978736909,17,Medium High
+physical_inactivity,2012,3151,7,0.002221516978736909,17,Medium High
+physical_inactivity,2013,3151,16,0.0050777530942557915,17,Medium High
+physical_inactivity,2014,3151,9,0.002856236115518883,17,Medium High
+physical_inactivity,2015,3151,9,0.002856236115518883,17,Medium High
+physical_inactivity,2016,3151,9,0.002856236115518883,17,Medium High
+physical_inactivity,2017,3151,9,0.002856236115518883,17,Medium High
+physical_inactivity,2018,3151,9,0.002856236115518883,17,Medium High
+physical_inactivity,2019,3151,30,0.00952078705172961,17,Medium High
+physical_inactivity,2020,3151,11,0.003490955252300857,17,Medium High
+physical_inactivity,2021,3151,8,0.0025388765471278957,17,Medium High
+poor_mental_health_days,2008,3151,246,0.0780704538241828,13,Medium High
+poor_mental_health_days,2009,3151,206,0.06537607108854332,13,Medium High
+poor_mental_health_days,2010,3151,194,0.06156775626785148,13,Medium High
+poor_mental_health_days,2011,3151,289,0.09171691526499524,13,Medium High
+poor_mental_health_days,2012,3151,562,0.1783560774357347,13,Medium High
+poor_mental_health_days,2014,3151,11,0.003490955252300857,13,Medium High
+poor_mental_health_days,2015,3151,16,0.0050777530942557915,13,Medium High
+poor_mental_health_days,2016,3151,9,0.002856236115518883,13,Medium High
+poor_mental_health_days,2017,3151,9,0.002856236115518883,13,Medium High
+poor_mental_health_days,2018,3151,9,0.002856236115518883,13,Medium High
+poor_mental_health_days,2019,3151,30,0.00952078705172961,13,Medium High
+poor_mental_health_days,2020,3151,11,0.003490955252300857,13,Medium High
+poor_mental_health_days,2021,3151,8,0.0025388765471278957,13,Medium High
+poor_or_fair_health,2008,3151,440,0.13963821009203428,13,Medium High
+poor_or_fair_health,2009,3151,411,0.13043478260869565,13,Medium High
+poor_or_fair_health,2010,3151,409,0.12980006347191367,13,Medium High
+poor_or_fair_health,2011,3151,408,0.12948270390352268,13,Medium High
+poor_or_fair_health,2012,3151,410,0.13011742304030466,13,Medium High
+poor_or_fair_health,2014,3151,11,0.003490955252300857,13,Medium High
+poor_or_fair_health,2015,3151,16,0.0050777530942557915,13,Medium High
+poor_or_fair_health,2016,3151,9,0.002856236115518883,13,Medium High
+poor_or_fair_health,2017,3151,9,0.002856236115518883,13,Medium High
+poor_or_fair_health,2018,3151,9,0.002856236115518883,13,Medium High
+poor_or_fair_health,2019,3151,30,0.00952078705172961,13,Medium High
+poor_or_fair_health,2020,3151,11,0.003490955252300857,13,Medium High
+poor_or_fair_health,2021,3151,8,0.0025388765471278957,13,Medium High
+poor_physical_health_days,2008,3151,247,0.07838781339257378,13,Medium High
+poor_physical_health_days,2009,3151,209,0.06632814979371628,13,Medium High
+poor_physical_health_days,2010,3151,193,0.06125039669946049,13,Medium High
+poor_physical_health_days,2011,3151,254,0.0806093303713107,13,Medium High
+poor_physical_health_days,2012,3151,344,0.10917169152649953,13,Medium High
+poor_physical_health_days,2014,3151,11,0.003490955252300857,13,Medium High
+poor_physical_health_days,2015,3151,16,0.0050777530942557915,13,Medium High
+poor_physical_health_days,2016,3151,9,0.002856236115518883,13,Medium High
+poor_physical_health_days,2017,3151,9,0.002856236115518883,13,Medium High
+poor_physical_health_days,2018,3151,9,0.002856236115518883,13,Medium High
+poor_physical_health_days,2019,3151,30,0.00952078705172961,13,Medium High
+poor_physical_health_days,2020,3151,11,0.003490955252300857,13,Medium High
+poor_physical_health_days,2021,3151,8,0.0025388765471278957,13,Medium High
+population,2009,3151,10,0.0031735956839098697,13,Medium High
+population,2011,3151,10,0.0031735956839098697,13,Medium High
+population,2012,3151,10,0.0031735956839098697,13,Medium High
+population,2013,3151,10,0.0031735956839098697,13,Medium High
+population,2014,3151,11,0.003490955252300857,13,Medium High
+population,2015,3151,16,0.0050777530942557915,13,Medium High
+population,2016,3151,9,0.002856236115518883,13,Medium High
+population,2017,3151,9,0.002856236115518883,13,Medium High
+population,2018,3151,9,0.002856236115518883,13,Medium High
+population,2019,3151,9,0.002856236115518883,13,Medium High
+population,2020,3151,9,0.002856236115518883,13,Medium High
+population,2021,3151,9,0.002856236115518883,13,Medium High
+population,2022,3151,8,0.0025388765471278957,13,Medium High
+premature_age-adjusted_mortality,2010,3151,79,0.02507140590288797,10,Medium
+premature_age-adjusted_mortality,2012,3151,79,0.02507140590288797,10,Medium
+premature_age-adjusted_mortality,2013,3151,76,0.02411932719771501,10,Medium
+premature_age-adjusted_mortality,2015,3151,79,0.02507140590288797,10,Medium
+premature_age-adjusted_mortality,2016,3151,74,0.023484608060933037,10,Medium
+premature_age-adjusted_mortality,2017,3151,70,0.02221516978736909,10,Medium
+premature_age-adjusted_mortality,2018,3151,69,0.021897810218978103,10,Medium
+premature_age-adjusted_mortality,2019,3151,70,0.02221516978736909,10,Medium
+premature_age-adjusted_mortality,2020,3151,69,0.021897810218978103,10,Medium
+premature_age-adjusted_mortality,2021,3151,63,0.01999365280863218,10,Medium
+premature_death,1999,3151,268,0.08505236432878452,23,Medium High
+premature_death,2000,3151,273,0.08663916217073944,23,Medium High
+premature_death,2001,3151,285,0.0904474769914313,23,Medium High
+premature_death,2002,3151,285,0.0904474769914313,23,Medium High
+premature_death,2003,3151,283,0.08981275785464932,23,Medium High
+premature_death,2004,3151,289,0.09171691526499524,23,Medium High
+premature_death,2005,3151,293,0.09298635353855919,23,Medium High
+premature_death,2006,3151,75,0.023801967629324024,23,Medium High
+premature_death,2007,3151,73,0.02316724849254205,23,Medium High
+premature_death,2008,3151,77,0.024436686766105997,23,Medium High
+premature_death,2009,3151,84,0.026658203744842908,23,Medium High
+premature_death,2010,3151,76,0.02411932719771501,23,Medium High
+premature_death,2011,3151,82,0.026023484608060934,23,Medium High
+premature_death,2012,3151,76,0.02411932719771501,23,Medium High
+premature_death,2013,3151,73,0.02316724849254205,23,Medium High
+premature_death,2014,3151,79,0.02507140590288797,23,Medium High
+premature_death,2015,3151,73,0.02316724849254205,23,Medium High
+premature_death,2016,3151,66,0.020945731513805143,23,Medium High
+premature_death,2017,3151,70,0.02221516978736909,23,Medium High
+premature_death,2018,3151,67,0.02126309108219613,23,Medium High
+premature_death,2019,3151,70,0.02221516978736909,23,Medium High
+premature_death,2020,3151,69,0.021897810218978103,23,Medium High
+premature_death,2021,3151,63,0.01999365280863218,23,Medium High
+preventable_hospital_stays_10_18,2006,3151,82,0.026023484608060934,9,Medium
+preventable_hospital_stays_10_18,2007,3151,35,0.011107584893684545,9,Medium
+preventable_hospital_stays_10_18,2009,3151,208,0.0660107902253253,9,Medium
+preventable_hospital_stays_10_18,2010,3151,140,0.04443033957473818,9,Medium
+preventable_hospital_stays_10_18,2011,3151,204,0.06474135195176134,9,Medium
+preventable_hospital_stays_10_18,2012,3151,162,0.051412250079339895,9,Medium
+preventable_hospital_stays_10_18,2013,3151,93,0.02951443986036179,9,Medium
+preventable_hospital_stays_10_18,2014,3151,103,0.03268803554427166,9,Medium
+preventable_hospital_stays_10_18,2015,3151,131,0.041574103459219296,9,Medium
+preventable_hospital_stays_19_24,2012,3151,25,0.007933989209774674,10,Medium
+preventable_hospital_stays_19_24,2013,3151,26,0.008251348778165662,10,Medium
+preventable_hospital_stays_19_24,2014,3151,24,0.007616629641383688,10,Medium
+preventable_hospital_stays_19_24,2015,3151,25,0.007933989209774674,10,Medium
+preventable_hospital_stays_19_24,2016,3151,47,0.014915899714376388,10,Medium
+preventable_hospital_stays_19_24,2017,3151,52,0.016502697556331325,10,Medium
+preventable_hospital_stays_19_24,2018,3151,54,0.0171374166931133,10,Medium
+preventable_hospital_stays_19_24,2019,3151,62,0.019676293240241192,10,Medium
+preventable_hospital_stays_19_24,2020,3151,80,0.025388765471278957,10,Medium
+preventable_hospital_stays_19_24,2021,3151,78,0.024754046334496984,10,Medium
+primary_care_physicians,2008,3151,10,0.0031735956839098697,14,Medium High
+primary_care_physicians,2009,3151,187,0.05934623928911457,14,Medium High
+primary_care_physicians,2010,3151,6,0.001904157410345922,14,Medium High
+primary_care_physicians,2011,3151,6,0.001904157410345922,14,Medium High
+primary_care_physicians,2012,3151,6,0.001904157410345922,14,Medium High
+primary_care_physicians,2013,3151,6,0.001904157410345922,14,Medium High
+primary_care_physicians,2014,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2015,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2016,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2017,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2018,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2019,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2020,3151,9,0.002856236115518883,14,Medium High
+primary_care_physicians,2021,3151,8,0.0025388765471278957,14,Medium High
+reading_scores,2016,3151,645,0.2046969216121866,2,Least
+reading_scores,2018,3151,370,0.11742304030466519,2,Least
+residential_segregation_-_black/white,2014,3151,1146,0.3636940653760711,9,Medium
+residential_segregation_-_black/white,2015,3151,1116,0.3541732783243415,9,Medium
+residential_segregation_-_black/white,2016,3151,1100,0.3490955252300857,9,Medium
+residential_segregation_-_black/white,2017,3151,1092,0.34655664868295777,9,Medium
+residential_segregation_-_black/white,2018,3151,1082,0.3433830529990479,9,Medium
+residential_segregation_-_black/white,2019,3151,1061,0.3367185020628372,9,Medium
+residential_segregation_-_black/white,2020,3151,1073,0.34052681688352904,9,Medium
+residential_segregation_-_black/white,2021,3151,1068,0.3389400190415741,9,Medium
+residential_segregation_-_black/white,2022,3151,1075,0.341161536020311,9,Medium
+residential_segregation_-_non-white/white,2014,3151,371,0.11774039987305618,7,Least
+residential_segregation_-_non-white/white,2015,3151,377,0.11964455728340209,7,Least
+residential_segregation_-_non-white/white,2016,3151,365,0.11583624246271025,7,Least
+residential_segregation_-_non-white/white,2017,3151,356,0.11298000634719137,7,Least
+residential_segregation_-_non-white/white,2018,3151,360,0.11424944462075531,7,Least
+residential_segregation_-_non-white/white,2019,3151,350,0.11107584893684544,7,Least
+residential_segregation_-_non-white/white,2020,3151,301,0.09552523008568709,7,Least
+school_funding_adequacy,2010,3151,92,0.029197080291970802,12,Medium
+school_funding_adequacy,2011,3151,91,0.028879720723579815,12,Medium
+school_funding_adequacy,2012,3151,91,0.028879720723579815,12,Medium
+school_funding_adequacy,2013,3151,97,0.03078387813392574,12,Medium
+school_funding_adequacy,2014,3151,95,0.030149158997143762,12,Medium
+school_funding_adequacy,2015,3151,93,0.02951443986036179,12,Medium
+school_funding_adequacy,2016,3151,94,0.029831799428752775,12,Medium
+school_funding_adequacy,2017,3151,94,0.029831799428752775,12,Medium
+school_funding_adequacy,2018,3151,97,0.03078387813392574,12,Medium
+school_funding_adequacy,2019,3151,90,0.02856236115518883,12,Medium
+school_funding_adequacy,2020,3151,68,0.021580450650587116,12,Medium
+school_funding_adequacy,2021,3151,92,0.029197080291970802,12,Medium
+school_funding_adequacy_2023,2009,3151,63,0.01999365280863218,12,Medium
+school_funding_adequacy_2023,2010,3151,62,0.019676293240241192,12,Medium
+school_funding_adequacy_2023,2011,3151,62,0.019676293240241192,12,Medium
+school_funding_adequacy_2023,2012,3151,64,0.020311012377023166,12,Medium
+school_funding_adequacy_2023,2013,3151,71,0.022532529355760077,12,Medium
+school_funding_adequacy_2023,2014,3151,70,0.02221516978736909,12,Medium
+school_funding_adequacy_2023,2015,3151,70,0.02221516978736909,12,Medium
+school_funding_adequacy_2023,2016,3151,74,0.023484608060933037,12,Medium
+school_funding_adequacy_2023,2017,3151,88,0.027927642018406855,12,Medium
+school_funding_adequacy_2023,2018,3151,91,0.028879720723579815,12,Medium
+school_funding_adequacy_2023,2019,3151,92,0.029197080291970802,12,Medium
+school_funding_adequacy_2023,2020,3151,68,0.021580450650587116,12,Medium
+school_segregation,2021,3151,251,0.07965725166613774,3,Least
+school_segregation,2022,3151,241,0.07648365598222787,3,Least
+school_segregation,2023,3151,229,0.07267534116153603,3,Least
+severe_housing_cost_burden,2017,3151,10,0.0031735956839098697,6,Least
+severe_housing_cost_burden,2018,3151,13,0.004125674389082831,6,Least
+severe_housing_cost_burden,2019,3151,12,0.003808314820691844,6,Least
+severe_housing_cost_burden,2020,3151,13,0.004125674389082831,6,Least
+severe_housing_cost_burden,2021,3151,14,0.004443033957473818,6,Least
+severe_housing_cost_burden,2022,3151,13,0.004125674389082831,6,Least
+severe_housing_problems,2010,3151,10,0.0031735956839098697,11,Medium
+severe_housing_problems,2011,3151,10,0.0031735956839098697,11,Medium
+severe_housing_problems,2012,3151,10,0.0031735956839098697,11,Medium
+severe_housing_problems,2013,3151,16,0.0050777530942557915,11,Medium
+severe_housing_problems,2014,3151,9,0.002856236115518883,11,Medium
+severe_housing_problems,2015,3151,9,0.002856236115518883,11,Medium
+severe_housing_problems,2016,3151,9,0.002856236115518883,11,Medium
+severe_housing_problems,2017,3151,9,0.002856236115518883,11,Medium
+severe_housing_problems,2018,3151,9,0.002856236115518883,11,Medium
+severe_housing_problems,2019,3151,9,0.002856236115518883,11,Medium
+severe_housing_problems,2020,3151,8,0.0025388765471278957,11,Medium
+sexually_transmitted_infections,2007,3151,8,0.0025388765471278957,15,Medium High
+sexually_transmitted_infections,2008,3151,92,0.029197080291970802,15,Medium High
+sexually_transmitted_infections,2009,3151,7,0.002221516978736909,15,Medium High
+sexually_transmitted_infections,2010,3151,14,0.004443033957473818,15,Medium High
+sexually_transmitted_infections,2011,3151,193,0.06125039669946049,15,Medium High
+sexually_transmitted_infections,2012,3151,189,0.05998095842589654,15,Medium High
+sexually_transmitted_infections,2013,3151,188,0.05966359885750555,15,Medium High
+sexually_transmitted_infections,2014,3151,16,0.0050777530942557915,15,Medium High
+sexually_transmitted_infections,2015,3151,176,0.05585528403681371,15,Medium High
+sexually_transmitted_infections,2016,3151,167,0.052999047921294826,15,Medium High
+sexually_transmitted_infections,2017,3151,161,0.051094890510948905,15,Medium High
+sexually_transmitted_infections,2018,3151,163,0.05172960964773088,15,Medium High
+sexually_transmitted_infections,2019,3151,127,0.04030466518565535,15,Medium High
+sexually_transmitted_infections,2020,3151,132,0.041891463027610286,15,Medium High
+sexually_transmitted_infections,2021,3151,153,0.04855601396382101,15,Medium High
+social_associations,2012,3151,10,0.0031735956839098697,10,Medium
+social_associations,2013,3151,10,0.0031735956839098697,10,Medium
+social_associations,2014,3151,16,0.0050777530942557915,10,Medium
+social_associations,2015,3151,9,0.002856236115518883,10,Medium
+social_associations,2016,3151,9,0.002856236115518883,10,Medium
+social_associations,2017,3151,9,0.002856236115518883,10,Medium
+social_associations,2018,3151,9,0.002856236115518883,10,Medium
+social_associations,2019,3151,9,0.002856236115518883,10,Medium
+social_associations,2020,3151,9,0.002856236115518883,10,Medium
+social_associations,2021,3151,8,0.0025388765471278957,10,Medium
+some_college,2009,3151,10,0.0031735956839098697,14,Medium High
+some_college,2010,3151,10,0.0031735956839098697,14,Medium High
+some_college,2011,3151,10,0.0031735956839098697,14,Medium High
+some_college,2012,3151,10,0.0031735956839098697,14,Medium High
+some_college,2013,3151,10,0.0031735956839098697,14,Medium High
+some_college,2014,3151,11,0.003490955252300857,14,Medium High
+some_college,2015,3151,16,0.0050777530942557915,14,Medium High
+some_college,2016,3151,9,0.002856236115518883,14,Medium High
+some_college,2017,3151,9,0.002856236115518883,14,Medium High
+some_college,2018,3151,9,0.002856236115518883,14,Medium High
+some_college,2019,3151,9,0.002856236115518883,14,Medium High
+some_college,2020,3151,9,0.002856236115518883,14,Medium High
+some_college,2021,3151,9,0.002856236115518883,14,Medium High
+some_college,2022,3151,8,0.0025388765471278957,14,Medium High
+suicides,2018,3151,772,0.24500158679784195,4,Least
+suicides,2019,3151,755,0.23960647413519517,4,Least
+suicides,2020,3151,718,0.22786417010472865,4,Least
+suicides,2021,3151,724,0.2297683275150746,4,Least
+teen_births,2006,3151,184,0.058394160583941604,14,Medium High
+teen_births,2007,3151,187,0.05934623928911457,14,Medium High
+teen_births,2008,3151,189,0.05998095842589654,14,Medium High
+teen_births,2010,3151,191,0.060615677562678515,14,Medium High
+teen_births,2011,3151,104,0.03300539511266265,14,Medium High
+teen_births,2012,3151,111,0.035226912091399554,14,Medium High
+teen_births,2013,3151,109,0.03459219295461758,14,Medium High
+teen_births,2014,3151,123,0.0390352269120914,14,Medium High
+teen_births,2016,3151,137,0.043478260869565216,14,Medium High
+teen_births,2017,3151,153,0.04855601396382101,14,Medium High
+teen_births,2018,3151,164,0.05204696921612187,14,Medium High
+teen_births,2019,3151,182,0.05775944144715963,14,Medium High
+teen_births,2020,3151,198,0.06283719454141543,14,Medium High
+teen_births,2022,3151,224,0.07108854331958109,14,Medium High
+total_jail_adm_dcrp,2000,3151,291,0.09235163440177721,14,Medium High
+total_jail_adm_dcrp,2001,3151,291,0.09235163440177721,14,Medium High
+total_jail_adm_dcrp,2002,3151,286,0.09076483655982227,14,Medium High
+total_jail_adm_dcrp,2003,3151,286,0.09076483655982227,14,Medium High
+total_jail_adm_dcrp,2004,3151,289,0.09171691526499524,14,Medium High
+total_jail_adm_dcrp,2005,3151,289,0.09171691526499524,14,Medium High
+total_jail_adm_dcrp,2006,3151,290,0.09203427483338622,14,Medium High
+total_jail_adm_dcrp,2007,3151,291,0.09235163440177721,14,Medium High
+total_jail_adm_dcrp,2008,3151,291,0.09235163440177721,14,Medium High
+total_jail_adm_dcrp,2009,3151,290,0.09203427483338622,14,Medium High
+total_jail_adm_dcrp,2010,3151,290,0.09203427483338622,14,Medium High
+total_jail_adm_dcrp,2011,3151,290,0.09203427483338622,14,Medium High
+total_jail_adm_dcrp,2012,3151,290,0.09203427483338622,14,Medium High
+total_jail_adm_dcrp,2013,3151,288,0.09139955569660425,14,Medium High
+total_jail_adm_rate,1970,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1971,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1972,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1973,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1974,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1975,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1976,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1977,3151,2973,0.9435099968264044,49,High
+total_jail_adm_rate,1978,3151,295,0.09362107267534116,49,High
+total_jail_adm_rate,1979,3151,330,0.1047286575690257,49,High
+total_jail_adm_rate,1980,3151,328,0.10409393843224374,49,High
+total_jail_adm_rate,1981,3151,328,0.10409393843224374,49,High
+total_jail_adm_rate,1982,3151,328,0.10409393843224374,49,High
+total_jail_adm_rate,1983,3151,227,0.07204062202475404,49,High
+total_jail_adm_rate,1984,3151,243,0.07711837511900983,49,High
+total_jail_adm_rate,1985,3151,243,0.07711837511900983,49,High
+total_jail_adm_rate,1986,3151,243,0.07711837511900983,49,High
+total_jail_adm_rate,1987,3151,243,0.07711837511900983,49,High
+total_jail_adm_rate,1988,3151,221,0.07013646461440813,49,High
+total_jail_adm_rate,1989,3151,318,0.10092034274833386,49,High
+total_jail_adm_rate,1990,3151,316,0.10028562361155188,49,High
+total_jail_adm_rate,1991,3151,316,0.10028562361155188,49,High
+total_jail_adm_rate,1992,3151,321,0.10187242145350682,49,High
+total_jail_adm_rate,1993,3151,319,0.10123770231672485,49,High
+total_jail_adm_rate,1994,3151,284,0.0901301174230403,49,High
+total_jail_adm_rate,1995,3151,284,0.0901301174230403,49,High
+total_jail_adm_rate,1996,3151,284,0.0901301174230403,49,High
+total_jail_adm_rate,1997,3151,284,0.0901301174230403,49,High
+total_jail_adm_rate,1998,3151,283,0.08981275785464932,49,High
+total_jail_adm_rate,1999,3151,259,0.08219612821326563,49,High
+total_jail_adm_rate,2000,3151,346,0.10980641066328149,49,High
+total_jail_adm_rate,2001,3151,346,0.10980641066328149,49,High
+total_jail_adm_rate,2002,3151,346,0.10980641066328149,49,High
+total_jail_adm_rate,2003,3151,347,0.11012377023167248,49,High
+total_jail_adm_rate,2004,3151,348,0.11044112980006347,49,High
+total_jail_adm_rate,2005,3151,349,0.11075848936845446,49,High
+total_jail_adm_rate,2006,3151,346,0.10980641066328149,49,High
+total_jail_adm_rate,2007,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2008,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2009,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2010,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2011,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2012,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2013,3151,341,0.10821961282132657,49,High
+total_jail_adm_rate,2014,3151,340,0.10790225325293558,49,High
+total_jail_adm_rate,2015,3151,339,0.10758489368454459,49,High
+total_jail_adm_rate,2016,3151,339,0.10758489368454459,49,High
+total_jail_adm_rate,2017,3151,339,0.10758489368454459,49,High
+total_jail_adm_rate,2018,3151,339,0.10758489368454459,49,High
+total_jail_dis,1970,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1971,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1972,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1973,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1974,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1975,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1976,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1977,3151,2972,0.9431926372580133,49,High
+total_jail_dis,1978,3151,293,0.09298635353855919,49,High
+total_jail_dis,1979,3151,331,0.1050460171374167,49,High
+total_jail_dis,1980,3151,331,0.1050460171374167,49,High
+total_jail_dis,1981,3151,331,0.1050460171374167,49,High
+total_jail_dis,1982,3151,331,0.1050460171374167,49,High
+total_jail_dis,1983,3151,229,0.07267534116153603,49,High
+total_jail_dis,1984,3151,245,0.07775309425579181,49,High
+total_jail_dis,1985,3151,245,0.07775309425579181,49,High
+total_jail_dis,1986,3151,245,0.07775309425579181,49,High
+total_jail_dis,1987,3151,245,0.07775309425579181,49,High
+total_jail_dis,1988,3151,223,0.0707711837511901,49,High
+total_jail_dis,1989,3151,338,0.1072675341161536,49,High
+total_jail_dis,1990,3151,336,0.10663281497937163,49,High
+total_jail_dis,1991,3151,336,0.10663281497937163,49,High
+total_jail_dis,1992,3151,343,0.10885433195810854,49,High
+total_jail_dis,1993,3151,341,0.10821961282132657,49,High
+total_jail_dis,1994,3151,306,0.09711202792764202,49,High
+total_jail_dis,1995,3151,306,0.09711202792764202,49,High
+total_jail_dis,1996,3151,306,0.09711202792764202,49,High
+total_jail_dis,1997,3151,306,0.09711202792764202,49,High
+total_jail_dis,1998,3151,304,0.09647730879086004,49,High
+total_jail_dis,1999,3151,280,0.08886067914947636,49,High
+total_jail_dis,2000,3151,389,0.12345287210409393,49,High
+total_jail_dis,2001,3151,392,0.1244049508092669,49,High
+total_jail_dis,2002,3151,391,0.12408759124087591,49,High
+total_jail_dis,2003,3151,393,0.12472231037765788,49,High
+total_jail_dis,2004,3151,396,0.12567438908283085,49,High
+total_jail_dis,2005,3151,403,0.12789590606156775,49,High
+total_jail_dis,2006,3151,400,0.12694382735639478,49,High
+total_jail_dis,2007,3151,395,0.12535702951443986,49,High
+total_jail_dis,2008,3151,395,0.12535702951443986,49,High
+total_jail_dis,2009,3151,395,0.12535702951443986,49,High
+total_jail_dis,2010,3151,395,0.12535702951443986,49,High
+total_jail_dis,2011,3151,395,0.12535702951443986,49,High
+total_jail_dis,2012,3151,395,0.12535702951443986,49,High
+total_jail_dis,2013,3151,395,0.12535702951443986,49,High
+total_jail_dis,2014,3151,394,0.12503966994604887,49,High
+total_jail_dis,2015,3151,393,0.12472231037765788,49,High
+total_jail_dis,2016,3151,393,0.12472231037765788,49,High
+total_jail_dis,2017,3151,393,0.12472231037765788,49,High
+total_jail_dis,2018,3151,393,0.12472231037765788,49,High
+total_jail_pop_dcrp,2000,3151,281,0.08917803871786735,14,Medium High
+total_jail_pop_dcrp,2001,3151,281,0.08917803871786735,14,Medium High
+total_jail_pop_dcrp,2002,3151,278,0.08822596001269438,14,Medium High
+total_jail_pop_dcrp,2003,3151,282,0.08949539828625833,14,Medium High
+total_jail_pop_dcrp,2004,3151,283,0.08981275785464932,14,Medium High
+total_jail_pop_dcrp,2005,3151,285,0.0904474769914313,14,Medium High
+total_jail_pop_dcrp,2006,3151,286,0.09076483655982227,14,Medium High
+total_jail_pop_dcrp,2007,3151,287,0.09108219612821326,14,Medium High
+total_jail_pop_dcrp,2008,3151,287,0.09108219612821326,14,Medium High
+total_jail_pop_dcrp,2009,3151,287,0.09108219612821326,14,Medium High
+total_jail_pop_dcrp,2010,3151,287,0.09108219612821326,14,Medium High
+total_jail_pop_dcrp,2011,3151,287,0.09108219612821326,14,Medium High
+total_jail_pop_dcrp,2012,3151,287,0.09108219612821326,14,Medium High
+total_jail_pop_dcrp,2013,3151,285,0.0904474769914313,14,Medium High
+total_jail_pop_rate,1970,3151,224,0.07108854331958109,49,High
+total_jail_pop_rate,1971,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1972,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1973,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1974,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1975,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1976,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1977,3151,272,0.08632180260234847,49,High
+total_jail_pop_rate,1978,3151,200,0.06347191367819739,49,High
+total_jail_pop_rate,1979,3151,229,0.07267534116153603,49,High
+total_jail_pop_rate,1980,3151,227,0.07204062202475404,49,High
+total_jail_pop_rate,1981,3151,227,0.07204062202475404,49,High
+total_jail_pop_rate,1982,3151,227,0.07204062202475404,49,High
+total_jail_pop_rate,1983,3151,195,0.06188511583624246,49,High
+total_jail_pop_rate,1984,3151,209,0.06632814979371628,49,High
+total_jail_pop_rate,1985,3151,209,0.06632814979371628,49,High
+total_jail_pop_rate,1986,3151,209,0.06632814979371628,49,High
+total_jail_pop_rate,1987,3151,209,0.06632814979371628,49,High
+total_jail_pop_rate,1988,3151,201,0.06378927324658838,49,High
+total_jail_pop_rate,1989,3151,208,0.0660107902253253,49,High
+total_jail_pop_rate,1990,3151,206,0.06537607108854332,49,High
+total_jail_pop_rate,1991,3151,205,0.06505871152015233,49,High
+total_jail_pop_rate,1992,3151,205,0.06505871152015233,49,High
+total_jail_pop_rate,1993,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,1994,3151,203,0.06442399238337036,49,High
+total_jail_pop_rate,1995,3151,203,0.06442399238337036,49,High
+total_jail_pop_rate,1996,3151,203,0.06442399238337036,49,High
+total_jail_pop_rate,1997,3151,203,0.06442399238337036,49,High
+total_jail_pop_rate,1998,3151,203,0.06442399238337036,49,High
+total_jail_pop_rate,1999,3151,186,0.05902887972072358,49,High
+total_jail_pop_rate,2000,3151,197,0.06251983497302444,49,High
+total_jail_pop_rate,2001,3151,197,0.06251983497302444,49,High
+total_jail_pop_rate,2002,3151,197,0.06251983497302444,49,High
+total_jail_pop_rate,2003,3151,197,0.06251983497302444,49,High
+total_jail_pop_rate,2004,3151,197,0.06251983497302444,49,High
+total_jail_pop_rate,2005,3151,199,0.06315455410980642,49,High
+total_jail_pop_rate,2006,3151,199,0.06315455410980642,49,High
+total_jail_pop_rate,2007,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,2008,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,2009,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,2010,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,2011,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,2012,3151,196,0.06220247540463345,49,High
+total_jail_pop_rate,2013,3151,190,0.060298317994287524,49,High
+total_jail_pop_rate,2014,3151,190,0.060298317994287524,49,High
+total_jail_pop_rate,2015,3151,190,0.060298317994287524,49,High
+total_jail_pop_rate,2016,3151,190,0.060298317994287524,49,High
+total_jail_pop_rate,2017,3151,190,0.060298317994287524,49,High
+total_jail_pop_rate,2018,3151,190,0.060298317994287524,49,High
+total_jail_pretrial_rate,1970,3151,225,0.07140590288797208,49,High
+total_jail_pretrial_rate,1971,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1972,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1973,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1974,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1975,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1976,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1977,3151,285,0.0904474769914313,49,High
+total_jail_pretrial_rate,1978,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,1979,3151,248,0.07870517296096477,49,High
+total_jail_pretrial_rate,1980,3151,246,0.0780704538241828,49,High
+total_jail_pretrial_rate,1981,3151,246,0.0780704538241828,49,High
+total_jail_pretrial_rate,1982,3151,246,0.0780704538241828,49,High
+total_jail_pretrial_rate,1983,3151,225,0.07140590288797208,49,High
+total_jail_pretrial_rate,1984,3151,220,0.06981910504601714,49,High
+total_jail_pretrial_rate,1985,3151,218,0.06918438590923516,49,High
+total_jail_pretrial_rate,1986,3151,218,0.06918438590923516,49,High
+total_jail_pretrial_rate,1987,3151,218,0.06918438590923516,49,High
+total_jail_pretrial_rate,1988,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,1989,3151,213,0.06759758806728022,49,High
+total_jail_pretrial_rate,1990,3151,211,0.06696286893049826,49,High
+total_jail_pretrial_rate,1991,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,1992,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,1993,3151,202,0.06410663281497937,49,High
+total_jail_pretrial_rate,1994,3151,205,0.06505871152015233,49,High
+total_jail_pretrial_rate,1995,3151,205,0.06505871152015233,49,High
+total_jail_pretrial_rate,1996,3151,205,0.06505871152015233,49,High
+total_jail_pretrial_rate,1997,3151,205,0.06505871152015233,49,High
+total_jail_pretrial_rate,1998,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,1999,3151,186,0.05902887972072358,49,High
+total_jail_pretrial_rate,2000,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2001,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2002,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2003,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2004,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2005,3151,213,0.06759758806728022,49,High
+total_jail_pretrial_rate,2006,3151,213,0.06759758806728022,49,High
+total_jail_pretrial_rate,2007,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2008,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2009,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2010,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2011,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2012,3151,210,0.06664550936210727,49,High
+total_jail_pretrial_rate,2013,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,2014,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,2015,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,2016,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,2017,3151,204,0.06474135195176134,49,High
+total_jail_pretrial_rate,2018,3151,204,0.06474135195176134,49,High
+total_pop_15to64,1970,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1971,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1972,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1973,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1974,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1975,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1976,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1977,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1978,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1979,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1980,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1981,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1982,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1983,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1984,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1985,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1986,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1987,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1988,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1989,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1990,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1991,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1992,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1993,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1994,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1995,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1996,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1997,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1998,3151,12,0.003808314820691844,49,High
+total_pop_15to64,1999,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2000,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2001,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2002,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2003,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2004,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2005,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2006,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2007,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2008,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2009,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2010,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2011,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2012,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2013,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2014,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2015,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2016,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2017,3151,12,0.003808314820691844,49,High
+total_pop_15to64,2018,3151,12,0.003808314820691844,49,High
+total_prison_adm_rate,1970,3151,3031,0.9619168517930815,47,High
+total_prison_adm_rate,1971,3151,3010,0.9552523008568709,47,High
+total_prison_adm_rate,1972,3151,3011,0.9555696604252618,47,High
+total_prison_adm_rate,1973,3151,3007,0.9543002221516979,47,High
+total_prison_adm_rate,1974,3151,3002,0.9527134243097429,47,High
+total_prison_adm_rate,1975,3151,3002,0.9527134243097429,47,High
+total_prison_adm_rate,1976,3151,3006,0.9539828625833069,47,High
+total_prison_adm_rate,1977,3151,3002,0.9527134243097429,47,High
+total_prison_adm_rate,1978,3151,3003,0.9530307838781339,47,High
+total_prison_adm_rate,1979,3151,2997,0.951126626467788,47,High
+total_prison_adm_rate,1980,3151,3004,0.953348143446525,47,High
+total_prison_adm_rate,1981,3151,3001,0.952396064741352,47,High
+total_prison_adm_rate,1982,3151,2999,0.9517613456045699,47,High
+total_prison_adm_rate,1983,3151,1984,0.6296413836877182,47,High
+total_prison_adm_rate,1984,3151,1503,0.47699143129165344,47,High
+total_prison_adm_rate,1985,3151,906,0.2875277689622342,47,High
+total_prison_adm_rate,1986,3151,878,0.2786417010472866,47,High
+total_prison_adm_rate,1987,3151,851,0.27007299270072993,47,High
+total_prison_adm_rate,1988,3151,763,0.24214535068232307,47,High
+total_prison_adm_rate,1989,3151,585,0.1856553475087274,47,High
+total_prison_adm_rate,1990,3151,552,0.17518248175182483,47,High
+total_prison_adm_rate,1991,3151,548,0.17391304347826086,47,High
+total_prison_adm_rate,1992,3151,470,0.14915899714376388,47,High
+total_prison_adm_rate,1993,3151,490,0.15550618851158363,47,High
+total_prison_adm_rate,1994,3151,472,0.14979371628054586,47,High
+total_prison_adm_rate,1995,3151,484,0.1536020311012377,47,High
+total_prison_adm_rate,1996,3151,478,0.15169787369089177,47,High
+total_prison_adm_rate,1997,3151,480,0.15233259282767375,47,High
+total_prison_adm_rate,1998,3151,496,0.15741034592192954,47,High
+total_prison_adm_rate,1999,3151,501,0.1589971437638845,47,High
+total_prison_adm_rate,2000,3151,510,0.16185337987940338,47,High
+total_prison_adm_rate,2001,3151,474,0.15042843541732784,47,High
+total_prison_adm_rate,2002,3151,376,0.1193271977150111,47,High
+total_prison_adm_rate,2003,3151,381,0.12091399555696604,47,High
+total_prison_adm_rate,2004,3151,369,0.1171056807362742,47,High
+total_prison_adm_rate,2005,3151,375,0.11900983814662013,47,High
+total_prison_adm_rate,2006,3151,382,0.12123135512535703,47,High
+total_prison_adm_rate,2007,3151,385,0.12218343383052999,47,High
+total_prison_adm_rate,2008,3151,389,0.12345287210409393,47,High
+total_prison_adm_rate,2009,3151,386,0.12250079339892098,47,High
+total_prison_adm_rate,2010,3151,394,0.12503966994604887,47,High
+total_prison_adm_rate,2011,3151,318,0.10092034274833386,47,High
+total_prison_adm_rate,2012,3151,294,0.09330371310695018,47,High
+total_prison_adm_rate,2013,3151,292,0.0926689939701682,47,High
+total_prison_adm_rate,2014,3151,453,0.1437638844811171,47,High
+total_prison_adm_rate,2015,3151,651,0.20660107902253252,47,High
+total_prison_adm_rate,2016,3151,910,0.28879720723579816,47,High
+total_prison_pop_rate,1970,3151,3005,0.9536655030149159,47,High
+total_prison_pop_rate,1971,3151,3001,0.952396064741352,47,High
+total_prison_pop_rate,1972,3151,3000,0.952078705172961,47,High
+total_prison_pop_rate,1973,3151,2998,0.951443986036179,47,High
+total_prison_pop_rate,1974,3151,2995,0.9504919073310061,47,High
+total_prison_pop_rate,1975,3151,2995,0.9504919073310061,47,High
+total_prison_pop_rate,1976,3151,2994,0.950174547762615,47,High
+total_prison_pop_rate,1977,3151,2995,0.9504919073310061,47,High
+total_prison_pop_rate,1978,3151,2993,0.949857188194224,47,High
+total_prison_pop_rate,1979,3151,2993,0.949857188194224,47,High
+total_prison_pop_rate,1980,3151,2995,0.9504919073310061,47,High
+total_prison_pop_rate,1981,3151,2993,0.949857188194224,47,High
+total_prison_pop_rate,1982,3151,2995,0.9504919073310061,47,High
+total_prison_pop_rate,1983,3151,1350,0.4284354173278324,47,High
+total_prison_pop_rate,1984,3151,1129,0.3582989527134243,47,High
+total_prison_pop_rate,1985,3151,1035,0.3284671532846715,47,High
+total_prison_pop_rate,1986,3151,1017,0.32275468105363375,47,High
+total_prison_pop_rate,1987,3151,930,0.2951443986036179,47,High
+total_prison_pop_rate,1988,3151,796,0.25261821643922566,47,High
+total_prison_pop_rate,1989,3151,705,0.22373849571564583,47,High
+total_prison_pop_rate,1990,3151,679,0.21548714693748017,47,High
+total_prison_pop_rate,1991,3151,603,0.19136781973976516,47,High
+total_prison_pop_rate,1992,3151,595,0.18882894319263727,47,High
+total_prison_pop_rate,1993,3151,581,0.18438590923516343,47,High
+total_prison_pop_rate,1994,3151,572,0.18152967311964455,47,High
+total_prison_pop_rate,1995,3151,570,0.1808949539828626,47,High
+total_prison_pop_rate,1996,3151,566,0.17962551570929863,47,High
+total_prison_pop_rate,1997,3151,572,0.18152967311964455,47,High
+total_prison_pop_rate,1998,3151,583,0.1850206283719454,47,High
+total_prison_pop_rate,1999,3151,586,0.18597270707711838,47,High
+total_prison_pop_rate,2000,3151,650,0.20628371945414153,47,High
+total_prison_pop_rate,2001,3151,646,0.2050142811805776,47,High
+total_prison_pop_rate,2002,3151,551,0.17486512218343384,47,High
+total_prison_pop_rate,2003,3151,542,0.17200888606791495,47,High
+total_prison_pop_rate,2004,3151,532,0.16883529038400508,47,High
+total_prison_pop_rate,2005,3151,519,0.16470961599492226,47,High
+total_prison_pop_rate,2006,3151,525,0.16661377340526817,47,High
+total_prison_pop_rate,2007,3151,527,0.16724849254205015,47,High
+total_prison_pop_rate,2008,3151,521,0.1653443351317042,47,High
+total_prison_pop_rate,2009,3151,518,0.16439225642653127,47,High
+total_prison_pop_rate,2010,3151,512,0.16248809901618533,47,High
+total_prison_pop_rate,2011,3151,508,0.1612186607426214,47,High
+total_prison_pop_rate,2012,3151,528,0.16756585211044114,47,High
+total_prison_pop_rate,2013,3151,509,0.16153602031101238,47,High
+total_prison_pop_rate,2014,3151,631,0.2002538876547128,47,High
+total_prison_pop_rate,2015,3151,826,0.26213900349095526,47,High
+total_prison_pop_rate,2016,3151,860,0.2729292288162488,47,High
+traffic_volume,2018,3151,9,0.002856236115518883,3,Least
+traffic_volume,2019,3151,9,0.002856236115518883,3,Least
+traffic_volume,2023,3151,39,0.012377023167248492,3,Least
+unemployment,2002,3151,14,0.004443033957473818,21,Medium High
+unemployment,2003,3151,14,0.004443033957473818,21,Medium High
+unemployment,2004,3151,14,0.004443033957473818,21,Medium High
+unemployment,2005,3151,21,0.006664550936210727,21,Medium High
+unemployment,2006,3151,21,0.006664550936210727,21,Medium High
+unemployment,2007,3151,14,0.004443033957473818,21,Medium High
+unemployment,2008,3151,8,0.0025388765471278957,21,Medium High
+unemployment,2009,3151,8,0.0025388765471278957,21,Medium High
+unemployment,2010,3151,8,0.0025388765471278957,21,Medium High
+unemployment,2011,3151,8,0.0025388765471278957,21,Medium High
+unemployment,2012,3151,8,0.0025388765471278957,21,Medium High
+unemployment,2013,3151,8,0.0025388765471278957,21,Medium High
+unemployment,2014,3151,9,0.002856236115518883,21,Medium High
+unemployment,2015,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2016,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2017,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2018,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2019,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2020,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2021,3151,10,0.0031735956839098697,21,Medium High
+unemployment,2022,3151,9,0.002856236115518883,21,Medium High
+uninsured,2008,3151,14,0.004443033957473818,14,Medium High
+uninsured,2009,3151,8,0.0025388765471278957,14,Medium High
+uninsured,2010,3151,8,0.0025388765471278957,14,Medium High
+uninsured,2011,3151,8,0.0025388765471278957,14,Medium High
+uninsured,2012,3151,8,0.0025388765471278957,14,Medium High
+uninsured,2013,3151,4,0.0012694382735639479,14,Medium High
+uninsured,2014,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2015,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2016,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2017,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2018,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2019,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2020,3151,10,0.0031735956839098697,14,Medium High
+uninsured,2021,3151,9,0.002856236115518883,14,Medium High
+uninsured_adults,2005,3151,11,0.003490955252300857,15,Medium High
+uninsured_adults,2008,3151,6,0.001904157410345922,15,Medium High
+uninsured_adults,2009,3151,4,0.0012694382735639479,15,Medium High
+uninsured_adults,2010,3151,4,0.0012694382735639479,15,Medium High
+uninsured_adults,2011,3151,4,0.0012694382735639479,15,Medium High
+uninsured_adults,2012,3151,4,0.0012694382735639479,15,Medium High
+uninsured_adults,2013,3151,4,0.0012694382735639479,15,Medium High
+uninsured_adults,2014,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2015,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2016,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2017,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2018,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2019,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2020,3151,10,0.0031735956839098697,15,Medium High
+uninsured_adults,2021,3151,9,0.002856236115518883,15,Medium High
+uninsured_children,2008,3151,12,0.003808314820691844,14,Medium High
+uninsured_children,2009,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2010,3151,4,0.0012694382735639479,14,Medium High
+uninsured_children,2011,3151,4,0.0012694382735639479,14,Medium High
+uninsured_children,2012,3151,4,0.0012694382735639479,14,Medium High
+uninsured_children,2013,3151,4,0.0012694382735639479,14,Medium High
+uninsured_children,2014,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2015,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2016,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2017,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2018,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2019,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2020,3151,10,0.0031735956839098697,14,Medium High
+uninsured_children,2021,3151,9,0.002856236115518883,14,Medium High

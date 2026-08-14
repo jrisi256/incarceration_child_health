@@ -1,0 +1,168 @@
+---
+title: "Estimating differences in duplicated entries"
+format: pdf
+execute:
+  echo: FALSE
+---
+
+```{r, message = F}
+library(here)
+library(readr)
+library(dplyr)
+library(purrr)
+library(knitr)
+library(ggplot2)
+library(forcats)
+library(flextable)
+```
+
+```{r, message = F}
+longitudinal_early <-
+  read_csv(
+    here("1_clean_chrr_wphi", "output", "3_dedupe", "longitudinal_early.csv.gz")
+  ) %>%
+  filter(stem == "raw_value")
+
+longitudinal_late <-
+  read_csv(
+    here("1_clean_chrr_wphi", "output", "3_dedupe", "longitudinal_late.csv.gz")
+  ) %>%
+  filter(stem == "raw_value")
+```
+
+None of the values which did not match between the cross-sectional and longitudinal data had to be de-duped. Stated more plainly, any observation which had different cross-section vs. longitudinal estimates did not have more than one observation for a given year or year range in which the estimates were different (i.e., no duplicates). See the row corresponding to **no match** and either **early** or **late**. This is good because it means there are no cascading design decisions. One could choose to use cross-sectional or longitudinal estimates without it affecting the de-duplication process.
+
+```{r}
+longitudinal_early_ktab <-
+  kable(
+    as.data.frame(
+      table(longitudinal_early$cross_or_longitudinal, longitudinal_early$dedupe)
+    )
+  )
+
+longitudinal_late_ktab <-
+  kable(
+    as.data.frame(
+      table(longitudinal_late$cross_or_longitudinal, longitudinal_late$dedupe)
+    )
+  )
+```
+
+```{r}
+longitudinal_early_ktab
+longitudinal_late_ktab
+```
+
+**Early** and **late** refers to if the value comes from the earlier or later year in cases where we had multiple observations for the same year (or year range), and the values were different. **Same value** indicates there were multiple observations for the same year (or year range), and both values were the same. Finally **no duplicate** indicates there were not multiple observations for the same year (or year range). As shown, only a very small number of estimates have multiple observations for the same place + time.
+
+```{r}
+compare_tbl <- table(longitudinal_early$dedupe)
+compare_tbl_prop <- prop.table(compare_tbl) * 100
+flextable(as.data.frame(compare_tbl))
+flextable(as.data.frame(compare_tbl_prop))
+```
+
+* **Number of rows**: `r nrow(longitudinal_early)`
+* **Number of non-duplicates (regardless of same values)**: `r compare_tbl[["no duplicate"]] + compare_tbl[["same value"]]`
+* **Percent of non-duplicates (regardless of same values)**: `r compare_tbl_prop[["no duplicate"]] +  compare_tbl_prop[["same value"]]`
+
+```{r}
+compare <-
+  full_join(
+    select(longitudinal_early, -cross_or_longitudinal, -release_year, -stem),
+    select(longitudinal_late, -cross_or_longitudinal, -release_year, -stem),
+    by = c("full_fips", "variable", "race", "start_year", "end_year")
+  ) %>%
+  mutate(
+    dedupe =
+      case_when(
+        is.na(values.x) & is.na(values.y) ~ "both missing",
+        near(values.x, values.y) ~ "match",
+        !near(values.x, values.y) ~ "no match"
+      )
+  ) %>%
+  select(-dedupe.x, -dedupe.y)
+
+dedupe_variables <-
+  compare %>%
+  count(variable, dedupe) %>%
+  group_by(variable) %>%
+  filter(any(dedupe == "no match")) %>%
+  mutate(prcnt = n / sum(n)) %>%
+  ungroup() %>%
+  filter(dedupe == "no match")
+```
+
+Below we see the variables with the highest number of observations affected by multiple observations for the same place + time, and we also see the variables with the highest percentage of observations affected by multiple observations for the same place + time. Binary drinking water violations has about 1.1% of observation affected. This variable can only take two values (0/1) so it does not make sense to explore the differences in values further. Limited access to healthy foods only had 1 observation affected.
+
+```{r}
+ggplot(dedupe_variables) +
+  geom_bar(aes(x = fct_reorder(variable, n), y = n), stat = "identity") +
+  coord_flip() +
+  theme_bw() +
+  xlab("Variable") +
+  ylab("Number of variable rows where values do not match")
+
+ggplot(dedupe_variables, aes(x = fct_reorder(variable, prcnt), y = prcnt)) +
+  geom_bar(stat = "identity") +
+  coord_flip() +
+  theme_bw() +
+  xlab("Variable") +
+  ylab("Proportion of variable rows which do match")
+```
+
+```{r}
+non_matches <-
+  compare %>%
+  filter(dedupe == "no match") %>%
+  mutate(
+    ratio = if_else(values.x != 0 & values.y != 0, values.x / values.y, NaN)
+  ) %>%
+  group_by(variable) %>%
+  filter(n_distinct(ratio) > 1) %>%
+  ungroup()
+
+non_matching_vars <- unique(non_matches$variable)
+```
+
+For each variable which has at least one observation where there are multiple different estimates for the same time + place, I graph the distribution of the ratio of these multiple values. In other words, the earliest estimate is divided by the most recent estimate. A ratio of 1 means the values are the same. A value of 2 means the earlier estimate is twice as large as the most recent estimate, and a value of 0.5 means the most recent estimate is twice as large as the earlier estimate.
+
+For all three affected variables (Percentage not proficient in English, High school graduation, and traffic volume), the most recent vs. earlier estimates are mostly in accord with one another. There are some outlier values, but they are very rare. Results and conclusions are unlikely to change as a result of choosing to use the earlier estimates vs. the later estimates, but it may be worth checking regardless if it is easy to do so.
+
+```{r}
+densitychart <- function(df, col) {
+  df <- df %>% filter(variable == col)
+  values <- df %>% pull(ratio)
+  boxplot_coord <- max(density(values, na.rm = T)$y) / 2
+  
+  ggplot(df, aes(x = ratio)) +
+    geom_boxplot(aes(y = -boxplot_coord), width = boxplot_coord) +
+    geom_density() +
+    labs(x = col, y = "density") +
+    theme_bw()
+}
+
+map(as.list(non_matching_vars), densitychart, df = non_matches)
+```
+
+```{r}
+descriptive_table_ratio <-
+  non_matches %>%
+  group_by(variable) %>%
+  summarise(
+    mean = round(mean(ratio, na.rm = T), digits = 3),
+    sd = round(sd(ratio, na.rm = T), digits = 3),
+    min = round(min(ratio, na.rm = T), digits = 3),
+    p25 = round(quantile(ratio, probs = 0.25, na.rm = T)[["25%"]], digits = 3),
+    median = round(median(ratio, na.rm = T), digits = 3),
+    p75 = round(quantile(ratio, probs = 0.75, na.rm = T)[["75%"]], digits = 3),
+    iqr = round(IQR(ratio, na.rm = T), digits = 3),
+    mad = round(mad(ratio, na.rm = T), digits = 3),
+    max = round(max(ratio, na.rm = T), digits = 3),
+    nr_missing = sum(is.nan(ratio))
+  )
+
+ft <- flextable(descriptive_table_ratio)
+ft <- fit_to_width(ft, max_width = 7.5)
+ft
+```

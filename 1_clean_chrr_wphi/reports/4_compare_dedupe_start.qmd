@@ -1,0 +1,210 @@
+---
+title: "Estimating differences in duplicate start years"
+format: pdf
+execute:
+  echo: FALSE
+---
+
+```{r, message = F}
+library(here)
+library(readr)
+library(purrr)
+library(dplyr)
+library(ggplot2)
+library(forcats)
+library(flextable)
+```
+
+```{r, message = F}
+long_late_startyear_min <-
+  read_csv(
+    here(
+      "1_clean_chrr_wphi",
+      "output",
+      "4_dedupe_start_end",
+      "longitudinal_late_start_year_min.csv.gz"
+    )
+  ) %>%
+  filter(stem == "raw_value")
+
+long_late_startyear_max <-
+  read_csv(
+    here(
+      "1_clean_chrr_wphi",
+      "output",
+      "4_dedupe_start_end",
+      "longitudinal_late_start_year_max.csv.gz"
+    )
+  ) %>%
+  filter(stem == "raw_value")
+```
+
+Thankfully, there are very few cascades in the various data design decisions made. None of the values which had different cross sectional vs. longitudinal estimates had multiple different estimates for the same county + start year. Only one value which had a duplicate start year and end year entry was also affected by having multiple observations for the same start year.
+
+```{r}
+cross_or_long_minmax_start_ftab <-
+  flextable(
+    as.data.frame(
+      table(
+        long_late_startyear_max$cross_or_longitudinal,
+        long_late_startyear_max$dedupe_start_end_year
+      )
+    )
+  )
+
+dedupe_minmax_start_ftab <-
+  flextable(
+    as.data.frame(
+      table(
+        long_late_startyear_max$dedupe,
+        long_late_startyear_max$dedupe_start_end_year
+      )
+    )
+  )
+
+cross_or_long_minmax_start_ftab
+dedupe_minmax_start_ftab
+```
+
+The high-level issue were are trying to address is that we ideally want only **one year** to represent each estimate. However, some estimates correspond to a range of years (e.g., 2002 - 2004). Depending on one's goals, typically a researcher will pick the starting or ending year to represent the **year** of the estimate. When we do this with this data, we will get multiple estimates for the same time + place (i.e., they correspond to different ranges of time). In this report, we will examine how different the estimates are and how it then might affect subsequent analyses and conclusions.
+
+**Max** and **min** refer to if the estimate was taken from the range of years with the longest (i.e., max) or shortest (i.e., min) time span. **Early** and **late** refer to if we are using the starting year or the ending year of the time range to represent the year of the estimate. Finally **no duplicate** indicates there were not multiple observations for the same start year. As shown, only a very small number of estimates have multiple observations for the same county + year.
+
+```{r}
+compare_tbl <- table(long_late_startyear_min$dedupe_start_end_year)
+compare_tbl_prop <- prop.table(compare_tbl) * 100
+flextable(as.data.frame(compare_tbl))
+flextable(as.data.frame(compare_tbl_prop))
+```
+
+```{r}
+min_raw_slct <-
+  long_late_startyear_min %>%
+  select(
+    -cross_or_longitudinal,
+    -release_year,
+    -stem,
+    -dedupe,
+    -dedupe_start_end_year,
+    -end_year
+  )
+
+max_raw_slct <-
+  long_late_startyear_max %>%
+  select(
+    -cross_or_longitudinal,
+    -release_year,
+    -stem,
+    -dedupe,
+    -dedupe_start_end_year,
+    -end_year
+  )
+
+compare <-
+  full_join(
+    min_raw_slct,
+    max_raw_slct,
+    by = c("full_fips", "variable", "race", "start_year")
+  ) %>%
+  mutate(
+    match =
+      case_when(
+        is.na(values.x) & is.na(values.y) ~ "both missing",
+        near(values.x, values.y) ~ "match",
+        !near(values.x, values.y) ~ "no match"
+      )
+  )
+
+dedupe_variables <-
+  compare %>%
+  count(variable, match) %>%
+  group_by(variable) %>%
+  filter(any(match == "no match")) %>%
+  mutate(prcnt = n / sum(n)) %>%
+  ungroup() %>%
+  filter(match == "no match")
+```
+
+As shown below, there are eight variables which are affected by the problem mentioned above (multiple estimates having the same end year): violent crime, adult obesity, alcohol-impaired driving deaths, physical inactivity, infant mortality, inadequate social support, drinking water violations, and drinking water violations (binary).
+
+```{r}
+ggplot(dedupe_variables) +
+  geom_bar(aes(x = fct_reorder(variable, n), y = n), stat = "identity") +
+  coord_flip() +
+  theme_bw() +
+  xlab("Variable")
+
+ggplot(dedupe_variables, aes(x = fct_reorder(variable, prcnt), y = prcnt)) +
+  geom_bar(stat = "identity") +
+  coord_flip() +
+  theme_bw() +
+  xlab("Variable") +
+  ylab("Proportion of variable rows which do match")
+```
+
+```{r}
+non_matches <-
+  compare %>%
+  filter(match == "no match") %>%
+  mutate(
+    ratio =
+      if_else(
+        values.x != 0 & values.y != 0,
+        values.x / values.y,
+        NaN
+      )
+  ) %>%
+  group_by(variable) %>%
+  filter(n_distinct(ratio) > 1) %>%
+  ungroup()
+
+non_matching_vars <- unique(non_matches$variable)
+```
+
+```{r}
+densitychart <- function(df, col) {
+  df <- df %>% filter(variable == col)
+  values <- df %>% pull(ratio)
+  boxplot_coord <- max(density(values, na.rm = T)$y) / 2
+  
+  ggplot(df, aes(x = ratio)) +
+    geom_boxplot(aes(y = -boxplot_coord), width = boxplot_coord) +
+    geom_density() +
+    labs(x = col, y = "density") +
+    theme_bw()
+}
+
+map(as.list(non_matching_vars), densitychart, df = non_matches)
+```
+
+When compared to the estimates which are matched using the end year, the estimates which are matched on starting year are more sensitive to the choice of estimate used (i.e., using the estimate from the shortest or longest time range).
+
+Inadequate social support and physical inactivity seem to be the variables least affected by the choice of which estimate to use. Adult obesity and infant mortality also do not seem too affected by the choice of the variable, but they seem slightly more affected vs. inadequate social support and physical inactivity. Although, it is important to note that a relatively small amount of observations have multiple estimates for the same start year for infant mortality. Overall, in my judgment, I do not think one's results or substantive conclusions should change based on choosing one set of estimates vs. another for these variables.
+
+The estimates for violent crime, alcohol-impaired driving deaths, and drinking water violations, on the other hand, do seem to differ moderately depending on which set of estimates one uses. As such, I would strongly suggest one try both sets of estimates for these variables to see if results change substantively. One can also go to the original source of these variables to see if they can determine the true value for these estimates.
+
+Finally, there is drinking water violations (binary). This variable is a binary variable meaning it can only take two values (0/1). As a result, it does not make much sense to describe the distribution of the ratio of differences in estimates for this variable. Thankfully, though, this variable only had a very small proportion of observations affected by having multiple estimates for the same start year so I would conclude the choice of estimate should not really influence results or substantive conclusions.
+
+```{r}
+descriptive_table_ratio <-
+  non_matches %>%
+  group_by(variable) %>%
+  summarise(
+    mean = round(mean(ratio, na.rm = T), digits = 3),
+    sd = round(sd(ratio, na.rm = T), digits = 3),
+    min = round(min(ratio, na.rm = T), digits = 3),
+    p25 = round(quantile(ratio, probs = 0.25, na.rm = T)[["25%"]], digits = 3),
+    median = round(median(ratio, na.rm = T), digits = 3),
+    p75 = round(quantile(ratio, probs = 0.75, na.rm = T)[["75%"]], digits = 3),
+    iqr = round(IQR(ratio, na.rm = T), digits = 3),
+    mad = round(mad(ratio, na.rm = T), digits = 3),
+    max = round(max(ratio, na.rm = T), digits = 3),
+    nr_missing = sum(is.nan(ratio)),
+    prcnt_missing = round(sum(is.nan(ratio)) / n(), digits = 3),
+    nr_rows = n()
+  )
+
+ft <- flextable(descriptive_table_ratio)
+ft <- fit_to_width(ft, max_width = 7)
+ft
+```

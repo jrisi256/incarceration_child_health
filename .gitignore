@@ -38,6 +38,11 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 
-# data files, temporarily ignore
-*.txt
-*.csv
+# data files, ignore
+1_clean_chrr_wphi/input/data/
+1_clean_chrr_wphi/input/data_source/
+1_clean_chrr_wphi/input/trend_data/
+1_clean_chrr_wphi/output/
+2_visualize_missing_descriptive/input/
+*.csv.gz
+*.Rds

@@ -1,0 +1,242 @@
+---
+title: "Comparing Longitudinal and Cross-Sectional Estimates"
+execute: 
+  echo: FALSE
+format: pdf
+---
+
+```{r, message = F}
+library(here)
+library(dplyr)
+library(readr)
+library(purrr)
+library(ggplot2)
+library(forcats)
+library(flextable)
+```
+
+```{r, message = F}
+read_dir <- here("1_clean_chrr_wphi", "output", "2_joined")
+cross <- read_csv(here(read_dir, "2_cross_joined.csv.gz"))
+longitudinal <- read_csv(here(read_dir, "2_longitudinal_joined.csv.gz"))
+```
+
+```{r}
+cross_raw <-
+  cross %>%
+  filter(stem == "raw_value") %>%
+  select(-stem, -cross_or_longitudinal)
+
+longitudinal_raw <-
+  longitudinal %>%
+  filter(stem == "raw_value") %>%
+  select(-stem, -cross_or_longitudinal)
+```
+
+```{r}
+compare <-
+  full_join(
+    cross_raw,
+    longitudinal_raw,
+    by = c(
+      "full_fips", "release_year", "variable", "race", "start_year", "end_year"
+    )
+  ) %>%
+  filter(variable != "school_funding_adequacy") %>%
+  mutate(
+    cross_or_longitudinal =
+      case_when(
+        is.na(values.x) & is.na(values.y) ~ "both missing",
+        near(values.x, values.y) ~ "match",
+        !near(values.x, values.y) ~ "no match"
+      )
+  )
+
+compare_tbl <- table(compare$cross_or_longitudinal)
+compare_tbl_prop <- prop.table(compare_tbl) * 100
+```
+
+* **Number of rows**: `r nrow(compare)`
+* **Number of matches (regardless of missing)**: `r compare_tbl[["both missing"]] + compare_tbl[["match"]]`
+* **Percent of matches (regardless of missing)**: `r compare_tbl_prop[["both missing"]] + compare_tbl_prop[["match"]]`
+
+```{r}
+flextable(as.data.frame(compare_tbl))
+flextable(as.data.frame(compare_tbl_prop))
+```
+
+Below we see the variables with the highest number of observations affected by non-matches, and we also see the variables with the highest percentage of observations affected by non-matches.
+
+```{r}
+non_match_variables <-
+  compare %>%
+  count(variable, cross_or_longitudinal) %>%
+  group_by(variable) %>%
+  filter(any(cross_or_longitudinal == "no match")) %>%
+  mutate(prcnt = n / sum(n)) %>%
+  ungroup() %>%
+  filter(cross_or_longitudinal == "no match")
+
+ggplot(non_match_variables) +
+  geom_bar(aes(x = fct_reorder(variable, n), y = n), stat = "identity") +
+  coord_flip() +
+  theme_bw() +
+  xlab("Variable")
+
+ggplot(non_match_variables, aes(x = fct_reorder(variable, prcnt), y = prcnt)) +
+  geom_bar(stat = "identity") +
+  coord_flip() +
+  theme_bw() +
+  xlab("Variable") +
+  ylab("Proportion of variable rows which do match")
+```
+
+```{r}
+non_matches <-
+  compare %>%
+  filter(cross_or_longitudinal == "no match") %>%
+  mutate(
+    ratio = if_else(values.x != 0 & values.y != 0, values.x / values.y, NaN)
+  ) %>%
+  ungroup()
+
+non_matching_vars <- unique(non_matches$variable)
+```
+
+For each variable which has at least one non-match, I graph the distribution of non-matched values. Every variable is compared using a ratio. In other words, the cross-sectional estimate is divided by the longitudinal estimate. A ratio of 1 means the values are the same. A value of 2 means the cross-sectional estimate is twice as large as the longitudinal estimate, and a value of 0.5 means the longitudinal estimate is twice as large as the cross-sectional estimate.
+
+For uninsured children, uninsured adults, uninsured,  premature death, children in poverty, dentists, primary care physicians, and sexually transmitted infections, the choice of using cross-sectional or longitudinal estimates does not really matter. The values are largely the same. There are, of course, outlier values where the longitudinal and cross-sectional estimates are very different, but this is very rare. The difference in estimates for unemployment are also relatively small so I would also say it does not really matter if one uses longitudinal or cross-sectional estimates. However, the differences in estimates  are *slightly* larger when compared to the previous variables. 
+
+For air pollution particulate matter, the choice of using the longitudinal or cross-sectional estimate could matter. For some reason, longitudinal estimates appear to systematically smaller than the estimates from the cross-sectional data releases. However, this variable is only available cross-sectionally for a few years. In practice then, one may want to just stick with the longitudinal estimates to ensure consistency.
+
+```{r}
+densitychart <- function(df, col) {
+  df <- df %>% filter(variable == col)
+  values <- df %>% pull(ratio)
+  boxplot_coord <- max(density(values, na.rm = T)$y) / 2
+  
+  ggplot(df, aes(x = ratio)) +
+    geom_boxplot(aes(y = -boxplot_coord), width = boxplot_coord) +
+    geom_density() +
+    labs(x = col, y = "density") +
+    theme_bw()
+}
+
+map(as.list(non_matching_vars), densitychart, df = non_matches)
+```
+
+```{r}
+descriptive_table_diffs_ratios <-
+  non_matches %>%
+  group_by(variable) %>%
+  summarise(
+    mean = round(mean(ratio, na.rm = T), digits = 3),
+    sd = round(sd(ratio, na.rm = T), digits = 3),
+    min = round(min(ratio, na.rm = T), digits = 3),
+    p25 = round(quantile(ratio, probs = 0.25, na.rm = T)[["25%"]], digits = 3),
+    median = round(median(ratio, na.rm = T), digits = 3),
+    p75 = round(quantile(ratio, probs = 0.75, na.rm = T)[["75%"]], digits = 3),
+    iqr = round(IQR(ratio, na.rm = T), digits = 3),
+    mad = round(mad(ratio, na.rm = T), digits = 3),
+    max = round(max(ratio, na.rm = T), digits = 3),
+    nr_missing = sum(is.nan(ratio))
+  )
+
+ft <- flextable(descriptive_table_diffs_ratios)
+ft <- fit_to_width(ft, max_width = 7.5)
+ft
+```
+
+The 2024 longitudinal data release contained entirely new estimates for school funding adequacy which differed from all previous estimates of school funding adequacy. Also, the estimates for 2009 were no longer available. Rather than comparing the 2023 longitudinal estimates to the cross-sectional estimates (which largely comport with one another), it is more interesting and informative to compare the 2023 and 2024 longitudinal releases.
+
+The correlation plot indicates the variables are highly linearly and monotonically correlated which is somewhat reassuring. The distribution of the ratio of the two values indicate they are roughly, on average, similar (0.758 - 1.344 IQR) with a median ratio of 0.997. There are many outliers, though, which skew the distribution. In conclusion, one should exercise caution when using this variable and test that one's conclusions do not change as a result of using version of the variable vs. another.
+
+```{r}
+school_funding_2024 <-
+  longitudinal %>%
+  filter(variable == "school_funding_adequacy", stem == "raw_value") %>%
+  select(-stem, -cross_or_longitudinal, -race, -release_year)
+
+school_funding_2023 <-
+  longitudinal %>%
+  filter(variable == "school_funding_adequacy_2023", stem == "raw_value") %>%
+  mutate(variable = "school_funding_adequacy") %>%
+  select(-stem, -cross_or_longitudinal, -race, -release_year)
+
+school_funding <-
+  inner_join(
+    school_funding_2024,
+    school_funding_2023,
+    by = c("full_fips", "variable", "start_year", "end_year")
+  ) %>%
+  mutate(
+    ratio = if_else(values.x != 0 & values.y != 0, abs(values.x / values.y), NaN)
+  )
+
+cor_pearson <-
+  paste0(
+    "Pearson Correlation Coefficient: ", 
+    round(
+    cor(
+      school_funding$values.x, school_funding$values.y,
+      method = "pearson",
+      use = "complete.obs"
+    ),
+    digits = 3
+    )
+  )
+  
+cor_spearman <-
+  paste0(
+    "Spearman Rank Coefficient: ",
+    round(
+    cor(
+      school_funding$values.x, school_funding$values.y,
+      method = "spearman",
+      use = "complete.obs"
+    ),
+    digits = 3
+    )
+  )
+
+ggplot(school_funding, aes(x = values.x, y = values.y)) +
+  geom_point() +
+  geom_abline(intercept = 0, slope = 1) +
+  theme_bw() +
+  labs(
+    x = "School funding adequacy - 2024", y = "School funding adequacy - 2023"
+  ) +
+  geom_text(x = -30000, y = 60000, label = cor_pearson, size = 3) +
+  geom_text(x = -30000, y = 50000, label = cor_spearman, size = 3)
+
+boxplot_coords <- max(density(school_funding$ratio, na.rm = T)$y) / 2
+ggplot(school_funding, aes(x = ratio)) +
+    geom_boxplot(aes(y = -boxplot_coords), width = boxplot_coords) +
+    geom_density() +
+    labs(
+      x = "Absolute value of the difference in school funding adequacy (2023 vs. 2024)",
+      y = "Density of difference distribution"
+    ) +
+    theme_bw()
+
+descriptive_table_diffs_school_funding <-
+  school_funding %>%
+  summarise(
+    mean = round(mean(ratio, na.rm = T), digits = 3),
+    sd = round(sd(ratio, na.rm = T), digits = 3),
+    min = round(min(ratio, na.rm = T), digits = 3),
+    p25 = round(quantile(ratio, probs = 0.25, na.rm = T)[["25%"]], digits = 3),
+    median = round(median(ratio, na.rm = T), digits = 3),
+    p75 = round(quantile(ratio, probs = 0.75, na.rm = T)[["75%"]], digits = 3),
+    iqr = round(IQR(ratio, na.rm = T), digits = 3),
+    mad = round(mad(ratio, na.rm = T), digits = 3),
+    max = round(max(ratio, na.rm = T), digits = 3),
+    nr_missing = sum(is.nan(ratio))
+  )
+
+ft_school <- flextable(descriptive_table_diffs_school_funding)
+ft_school <- fit_to_width(ft_school, max_width = 7)
+ft_school
+```
+
+In conclusion, I believe the best estimates to use (in cases where they do no match) are the longitudinal estimates. For most variables, it will not make a difference. For air pollution particulate matter, for consistency purposes it seems better to use the longitudinal estimates. For school funding adequacy, the user will have to determine whether to use the 2023 or 2024 estimates.
