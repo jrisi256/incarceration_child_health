@@ -26,13 +26,13 @@ This repository uses a split-licensing model to separate code from non-code asse
 
 ## Incarceration Data
 
-## Sources
+### Sources
 
 * [Vera Institute Incarceration Trends](https://github.com/vera-institute/incarceration-trends)
 * [Prison Policy Initiative: The Geography of Mass Incarceration](https://www.prisonpolicy.org/origin/)
 * [Wisconsin Population Health Institute's County Health Rankings & Roadmaps](https://www.countyhealthrankings.org/health-data/methodology-and-sources/data-documentation)
 
-## Step 1 - Cleaning the county health rankings data
+### Step 1 - Cleaning the county health rankings data
 
 There are various steps involved in cleaning the data from the county health rankings:
 
@@ -56,22 +56,22 @@ It is possible if one were to make all the opposite decisions I made, one might 
 
 Of course, I also create a data table using the complete opposite of each of the data cleaning decisions I have made so I can test and ensure results are not substantively different.
 
-### Main Analysis Tables
+#### Main Analysis Tables
 
 * longitudinal_late_endyear_min.csv
 * longitudinal_late_startyear_min.csv
   * This means we are using the ***longitudinal estimates (rather than the cross-sectional)**, the estimates from the **most recent (latest) release**, and the estimates associated with the **smallest year range**.
 
-### Robustness Analysis Tables
+#### Robustness Analysis Tables
 
 * cross_early_endyear_max.csv
 * cross_early_startyear_max.csv
 
-## Step 2 - Selecting variables based on years/counties of availability, reliability and relevance
+### Step 2 - Selecting variables based on years/counties of availability, reliability and relevance
 
 There are a wide variety of variables made available by the County Health Rankings & Road-maps. However, some of these variables are only of limited utility due to the fact that they are only available for a limited number of years/counties. Additionally, due to the way the variable was collected, it may not be very reliable. Here I will detail the variables we drop and briefly why. If the variable is of particular substantive interest, I will provide details on the source of the variable and if more information could be obtained about it.
 
-### Checking for reliability (below variables are dropped)
+#### Checking for reliability (below variables are dropped)
 
 1. **Violent crime**: This variable stopped being reported after a certain period of time, and the last few periods of observation are all based on the same years. Additionally, this data comes from the UCR, and there have been some issues in using UCR data to aggregate crime to the county level.
 2. Binge drinking: It has been supplanted by the inclusion of excessive drinking.
@@ -98,7 +98,7 @@ There are a wide variety of variables made available by the County Health Rankin
 23. Census participation: This variable is only available for one point in time.
 24. Illiteracy: This variable is only available for one point in time.
 
-### Checking for missing values (below variable-year combinations are dropped)
+#### Checking for missing values (below variable-year combinations are dropped)
 
 1. Strangely, the living wage data is missing for all county-year observations.
 2. Mental health providers is missing from the years 2009 - 2011 and 2013.
@@ -134,7 +134,7 @@ There are a wide variety of variables made available by the County Health Rankin
 32. **Teen births** is completely missing in 2009 and 2015.
 33. **Uninsured adults** is completely missing from 2006 - 2007.
 
-#### Variables with a moderate to a moderately high amount of missing values (not enough to drop)
+##### Variables with a moderate to a moderately high amount of missing values (not enough to drop)
 
 1. **Alcohol-impaired driving deaths** (~8% - 9%).
 2. **Suicides**.
@@ -165,7 +165,7 @@ There are a wide variety of variables made available by the County Health Rankin
 27. Jail discharge rate, jail admission rate, population rate, and pre-trial rate (~5% - 10%).
 28. Prison admission and population rate (~10% - 30%).
 
-### Checking for years of availability (all variables dropped)
+#### Checking for years of availability (all variables dropped)
 
 1. All observations after 2018 are dropped since 2018 is the latest year of availability for the jail incarceration rate. Some variables which only have observations after 2018 are, as a result, also dropped. These variables **high school completion**, broadband access, **school segregation**, gender pay gap, **childcare cost burden**, and **child care centers**.
 
@@ -175,7 +175,7 @@ There are a wide variety of variables made available by the County Health Rankin
 
 4. **Math scores**, **reading scores**, and preventable hospital stays (2019 - 2024 release) each only have one observation prior to 2016. Thus, they are dropped for prison incarceration analysis.
 
-### Filling in missing values and obtaining older estimates
+#### Filling in missing values and obtaining older estimates
 
 1. **Violent crime**: Some researchers have cautioned against creating crime rates at the county level using UCR/NIBRS data. We could try, though.
 
@@ -244,7 +244,7 @@ There are a wide variety of variables made available by the County Health Rankin
     2. **Limited access to healthy foods** comes from the [USDA's Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/download-the-data/). Unfortunately, it does not look like there are many time points available for this dataset.
     3. **Food environment index** is a little confusing. I believe it is a custom created variable by CHRR using data from Map the Meal gap and the [Food Environment Atlas](https://www.ers.usda.gov/data-products/food-environment-atlas/go-to-the-atlas/) and possibly also the Food Access Research Atlas.
 
-### Relevance
+#### Relevance
 
 The main goal of the research project is create plausible estimates of the prison incarceration rate on childhood and teenager health + socioeconomic outcomes at the community level. This may also extend into trying to create estimates of the effect of incarceration on residential demographics and residential instability at the community level. As a result, there are going to be some variables which are just not very relevant to that modeling task, and they will be dropped.
 
